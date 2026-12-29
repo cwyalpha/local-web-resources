@@ -1,6 +1,8 @@
 /* Run with Node + playwright available in NODE_PATH; dependencies are maintenance-only. */
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http');
-const {chromium}=require('playwright');
+const {chromium}=require(require.resolve('playwright', {
+ paths:[__dirname,path.resolve(__dirname,'../../render-web-artifacts')]
+}));
 const args=process.argv.slice(2),arg=(k,f)=>args.includes(k)?args[args.indexOf(k)+1]:f;
 const root=path.resolve(arg('--server-dir',path.join(__dirname,'../../web-resources-server')));
 const output=path.resolve(arg('--output',path.join(__dirname,'../../reports/browser')));
@@ -36,6 +38,41 @@ async function run(name,work,viewport){
 async function functional(page,name){return page.evaluate(async name=>{
  const target=document.getElementById('target'),assert=(v,msg)=>{if(!v)throw Error(msg)};
  switch(name){
+ case 'gsap':{let state={x:0};gsap.to(state,{paused:true,x:100,ease:'none'}).progress(.5);assert(state.x===50,'seek');break;}
+ case 'lottie-web':{for(const renderer of ['svg','canvas']){const a=lottie.loadAnimation({container:target,renderer,autoplay:false,animationData:{v:'5.9.0',w:80,h:40,ip:0,op:20,fr:10,layers:[],assets:[]}});a.goToAndStop(5,true);assert(target.querySelector(renderer)&&a.currentFrame===5,renderer);a.destroy();}break;}
+ case 'aos':AOS.init({once:true});AOS.refreshHard();break;
+ case 'antv-g2':{const c=new G2.Chart({container:target,width:300,height:200});c.interval().data([{x:'A',y:3}]).encode('x','x').encode('y','y').animate(false);await c.render();assert(target.querySelector('canvas'),'G2 canvas');c.destroy();break;}
+ case 'antv-g6':{const g=new G6.Graph({container:target,width:300,height:200,animation:false,data:{nodes:[{id:'n',style:{x:20,y:20}}]}});await g.render();assert(g.getNodeData().length===1,'nodes');g.destroy();break;}
+ case 'apexcharts':{const c=new ApexCharts(target,{chart:{type:'line',animations:{enabled:false}},series:[{data:[2,3]}]});await c.render();assert(target.querySelector('svg'),'svg');c.destroy();break;}
+ case 'material-symbols':case 'material-design-icons':case 'bootstrap-icons':case 'tabler-icons':case 'remixicon':case 'font-awesome':{
+  const cls={'material-symbols':'material-symbols-outlined','material-design-icons':'material-icons','bootstrap-icons':'bi bi-check','tabler-icons':'ti ti-check','remixicon':'ri-home-line','font-awesome':'fa-solid fa-house'}[name];
+  target.innerHTML='<i class="'+cls+'">home</i>';
+  const st=getComputedStyle(target.firstChild,name.startsWith('material')?null:'::before');
+  const glyph=name.startsWith('material')?'home':st.content.replaceAll('"','');
+  const faces=await document.fonts.load(st.fontWeight+' 28px '+st.fontFamily,glyph);
+  assert(glyph!=='none'&&faces.length>0&&faces.every(f=>f.status==='loaded'),'glyph '+st.fontFamily+' '+glyph);break;
+ }
+ case 'element-plus':{let app=Vue.createApp({template:'<el-button>保存</el-button><el-date-picker />'});app.use(ElementPlus,{locale:ElementPlusLocaleZhCn});app.mount(target);await Vue.nextTick();assert(target.querySelector('button').textContent==='保存'&&target.querySelector('input'),'form');app.unmount();break;}
+ case 'floating-ui-dom':{target.innerHTML='<button>a</button><span>b</span>';let pos=await FloatingUIDOM.computePosition(...target.children);assert(Number.isFinite(pos.x),'position');break;}
+ case 'interactjs':{const i=interact(target).draggable(true);assert(i.draggable().enabled,'drag');i.unset();break;}
+ case 'lenis':{const l=new Lenis();l.raf(0);l.destroy();break;}
+ case 'konva':{const s=new Konva.Stage({container:target,width:60,height:40});const layer=new Konva.Layer();s.add(layer);layer.add(new Konva.Text({text:'中文'}));assert(s.toCanvas({pixelRatio:2}).width===120,'size');s.destroy();break;}
+ case 'photoswipe':{const box=new PhotoSwipeLightbox({pswpModule:PhotoSwipe});box.init();assert(box.loadAndOpen(0,[{html:'<div>离线图集</div>'}]),'gallery');await new Promise(r=>setTimeout(r,80));assert(document.querySelector('.pswp'),'lightbox');box.destroy();break;}
+ case 'leaflet':{let m=L.map(target).setView([0,0],4);L.geoJSON({type:'Point',coordinates:[0,0]}).addTo(m);await target.querySelector('.leaflet-marker-icon').decode();m.remove();break;}
+ case 'gridstack.js':{target.className='grid-stack';let g=GridStack.init({},target);g.addWidget({w:2,h:1});assert(g.save().length===1,'grid');g.destroy(false);break;}
+ case 'masonry':new Masonry(target).destroy();break;
+ case 'select2':target.innerHTML='<select><option>中文</option></select>';jQuery(target.firstChild).select2({language:'zh-CN'});assert(target.querySelector('.select2'),'select');break;
+ case 'jstree':jQuery(target).jstree({core:{data:['节点']}});assert(target.classList.contains('jstree'),'tree');break;
+ case 'noUiSlider':noUiSlider.create(target,{start:[1,3],range:{min:0,max:4}});assert(target.noUiSlider.get().length===2,'slider');break;
+ case 'nprogress':NProgress.start();NProgress.done();break;
+ case 'toastr.js':toastr.success('已保存');assert(document.querySelector('#toast-container'),'toast');break;
+ case 'typed.js':new Typed(target,{strings:['中文']}).destroy();break;
+ case 'clipboard.js':new ClipboardJS(target).destroy();break;
+ case 'html2canvas':assert((await html2canvas(target)).width>0,'canvas');break;
+ case 'localforage':await localforage.setItem('item','甲');assert(await localforage.getItem('item')==='甲','storage');break;
+ case 'showdown':assert(new showdown.Converter().makeHtml('# hi').includes('<h1'),'markdown');break;
+ case 'tailwindcss-browser':target.className='text-[31px]';await new Promise(r=>setTimeout(r,250));assert(getComputedStyle(target).fontSize==='31px','utility');break;
+
  case 'arquero':{const rows=aq.from([{g:'a',v:2},{g:'a',v:4},{g:'b',v:9}]).groupby('g').rollup({total:d=>aq.op.sum(d.v)}).objects();assert(rows.find(r=>r.g==='a').total===6&&rows.length===2,'group totals');break;}
  case 'simple-statistics':assert(ss.median([1,2,3,4])===2.5&&Math.abs(ss.sampleStandardDeviation([1,2,3])-1)<1e-10,'statistics');break;
  case 'phosphor-icons':{for(const [cls,family] of [['ph','Phosphor'],['ph-thin','Phosphor-Thin'],['ph-light','Phosphor-Light'],['ph-bold','Phosphor-Bold'],['ph-fill','Phosphor-Fill'],['ph-duotone','Phosphor-Duotone']]){const el=document.createElement('i');el.className=cls+' ph-heart';target.append(el);const style=getComputedStyle(el,'::before');assert(style.content!=='none'&&style.content!=='normal','icon glyph '+cls);const faces=await document.fonts.load('32px "'+family+'"',style.content.replaceAll('"',''));assert(faces.length>0&&faces.every(f=>f.status==='loaded'),'icon font '+family);}break;}
@@ -87,7 +124,10 @@ async function functional(page,name){return page.evaluate(async name=>{
 
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port+'/resources';
- const executable=arg('--browser',process.env.BROWSER_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe');
+ const executable=arg('--browser',process.env.BROWSER_PATH||[
+   chromium.executablePath(),'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+   '/usr/bin/chromium','/usr/bin/google-chrome','C:/Program Files/Google/Chrome/Application/chrome.exe'
+ ].find(p=>fs.existsSync(p)));
  browser=await chromium.launch({headless:true,executablePath:executable});
  const index=JSON.parse(fs.readFileSync(path.join(__dirname,'../components/index.json'),'utf8'));
  for(const lib of Object.values(index.categories).flat().filter(x=>x.entrypoints.length)){
@@ -95,14 +135,25 @@ async function functional(page,name){return page.evaluate(async name=>{
   await run('library-'+lib.name,async page=>{
    await page.goto(base.replace('/resources','/__test'));
    for(const entry of [...lib.entrypoints,...lib.optional_entrypoints]){
-    if(entry.kind==='css')await page.addStyleTag({url:base+'/'+entry.path});
+    if(entry.kind==='svg'){
+     await page.evaluate(async url=>{const img=new Image();img.src=url;await img.decode();if(!img.naturalWidth)throw Error('SVG');},base+'/'+entry.path);
+    }else if(entry.kind==='module'){
+     await page.evaluate(async url=>{
+      const map=document.createElement('script');map.type='importmap';map.textContent=JSON.stringify({imports:{three:url}});document.head.append(map);
+      const THREE=await import(url);
+      const {GLTFLoader}=await import(new URL('../loaders/GLTFLoader.js',url));
+      await import(new URL('../controls/OrbitControls.js',url));
+      const data=await new GLTFLoader().parseAsync(JSON.stringify({asset:{version:'2.0'},scenes:[{nodes:[0]}],nodes:[{name:'local'}]}),'');
+      if(!data.scene.getObjectByName('local')||!THREE.WebGLRenderer)throw Error('glTF');
+     },base+'/'+entry.path);
+    }else if(entry.kind==='css')await page.addStyleTag({url:base+'/'+entry.path});
     else if(entry.kind==='js')await page.addScriptTag({url:base+'/'+entry.path});
    }
    if(lib.global){const exists=await page.evaluate(g=>{if(g in window)return window[g]!=null;return g.split('.').reduce((v,k)=>v?.[k],window)!=null;},lib.global);if(!exists)throw Error('missing browser global '+lib.global);}
    return functional(page,lib.name);
   });
  }
- await run('fonts',async page=>{await page.goto(base.replace('/resources','/__test'));await page.addStyleTag({url:base+'/fonts/fonts.css'});return page.evaluate(async()=>{let results={};for(let font of ['Noto Sans SC','Noto Serif SC','Zhuque Fangsong','LXGW WenKai','LXGW WenKai Mono','Inter','Roboto','Merriweather','JetBrains Mono']){const faces=await document.fonts.load('24px "'+font+'"',font.includes('SC')||font.includes('WenKai')||font.includes('Fangsong')?'中文字体检查':'Report 2026');if(!faces.length||faces.some(f=>f.status!=='loaded'))throw Error('font '+font);results[font]=faces.length;}return results;});});
+ await run('fonts',async page=>{await page.goto(base.replace('/resources','/__test'));await page.addStyleTag({url:base+'/fonts/fonts.css'});return page.evaluate(async()=>{let results={};for(let font of ['Noto Sans SC','Noto Serif SC','Zhuque Fangsong','LXGW WenKai','LXGW WenKai Mono','Inter','Roboto','Merriweather','JetBrains Mono','Geist Variable','Manrope Variable','Space Grotesk Variable','ZCOOL XiaoWei','ZCOOL QingKe HuangYou']){const faces=await document.fonts.load('24px "'+font+'"',font.startsWith('ZCOOL')||font.includes('SC')||font.includes('WenKai')||font.includes('Fangsong')?'中文字体检查':'Report 2026');if(!faces.length||faces.some(f=>f.status!=='loaded'))throw Error('font '+font);results[font]=faces.length;}return results;});});
  await run('additional-fonts',async page=>{await page.goto(base.replace('/resources','/__test'));await page.addStyleTag({url:base+'/fonts/fonts.css'});return page.evaluate(async()=>{const results={};for(const spec of ['oblique 400 32px "Smiley Sans"','400 32px "Resource Han Rounded CN"','700 32px "Resource Han Rounded CN"']){const faces=await document.fonts.load(spec,'中文数据分析圆体标题');if(!faces.length||faces.some(f=>f.status!=='loaded'))throw Error(spec);results[spec]=faces.length;}return results;});});
  await run('data-style',async page=>{await page.goto(base+'/templates/data-style.html');await page.waitForFunction(()=>window.__RENDER_READY__);if(await page.locator('#total').textContent()!=='60'||await page.locator('#median').textContent()!=='15'||await page.locator('#rows tr').count()!==2)throw Error('analysis output');await page.screenshot({path:path.join(output,'data-style.png'),fullPage:true});return 'group totals, statistics, fonts and icons';});
  for(const viewport of [{width:1366,height:768},{width:1920,height:1080}]){
@@ -125,6 +176,50 @@ async function functional(page,name){return page.evaluate(async name=>{
  }
  await run('presentation-pdf',async page=>{await page.goto(base+'/templates/presentation-reveal.html?print-pdf');await page.waitForFunction(()=>window.__RENDER_READY__&&document.querySelectorAll('.pdf-page').length===6,{},{timeout:30000});const graph=await page.locator('.mermaid svg').boundingBox();if(!graph||graph.width<100||graph.height<40)throw Error('Mermaid print dimensions '+JSON.stringify(graph));await page.pdf({path:path.join(output,'presentation.pdf'),printBackground:true,preferCSSPageSize:true});return {pages:await page.locator('.pdf-page').count(),formula:await page.locator('.katex').count(),diagram:graph};});
  await run('impress',async page=>{await page.goto(base+'/templates/presentation-impress.html');await page.waitForFunction(()=>window.__RENDER_READY__);await page.keyboard.press('ArrowRight');await page.waitForTimeout(1200);if(await page.locator('.step.active').count()!==1)throw Error('active step');await page.screenshot({path:path.join(output,'impress.png')});return 'navigation';});
+ await run('save-and-reopen',async page=>{
+   const helper=fs.readFileSync(path.join(__dirname,'save-html.js'),'utf8');
+   const original=fs.readFileSync(path.join(root,'templates/chart-analysis.html'),'utf8').replaceAll('{BASE_URL}',base);
+   const editable=original.replace('<script>window.__RENDER_READY__=false;',`<script type="application/json" id="page-state">{"title":"原版","color":"#176b87"}</script>
+     <script>window.__RENDER_READY__=false;document.addEventListener('DOMContentLoaded',()=>{
+     const state=JSON.parse(document.getElementById('page-state').textContent);
+     document.querySelector('h1').textContent=state.title;`)
+     .replace("itemStyle:{color:'#176b87'}","itemStyle:{color:state.color}")
+     .replace('</script></body>',`});</script><button data-editor>另存</button><script data-editor>${helper}</script></body>`);
+   await page.goto(base.replace('/resources','/__test'));
+   await page.setContent(editable);
+   await page.waitForFunction(()=>window.__RENDER_READY__);
+   const download=page.waitForEvent('download');
+   const revised={title:'分析修订 </script> 甲',color:'#ab1234'};
+   await page.evaluate(state=>window.saveEditedHTML(state),revised);
+   const file=path.join(output,'moved','revision.html');
+   await (await download).saveAs(file);
+   const ctx=await browser.newContext({viewport:{width:390,height:844}});
+   try{
+    const moved=await ctx.newPage();
+    const errors=[];
+    moved.on('pageerror',e=>errors.push(e.message));
+    moved.on('response',r=>{if(r.status()>=400)errors.push(r.url());});
+    const url=require('node:url').pathToFileURL(file).href;
+    await ctx.route('**/*',r=>{
+     const u=new URL(r.request().url());
+     if(u.href===url||u.origin===new URL(base).origin||['data:','blob:'].includes(u.protocol))return r.continue();
+     errors.push(u.href);return r.abort();
+    });
+    await moved.goto(url);
+    await moved.waitForFunction(()=>window.__RENDER_READY__,null,{timeout:15000});
+    const check=await moved.evaluate(()=>({
+      title:document.querySelector('h1').textContent,color:analysisChart.getOption().series[0].itemStyle.color,
+      editors:document.querySelectorAll('[data-editor]').length,overflow:document.documentElement.scrollWidth>innerWidth,
+      charts:document.querySelectorAll('#histogram canvas').length
+    }));
+    if(check.title!==revised.title||check.color!==revised.color||check.editors||check.charts!==1||check.overflow||errors.length)
+      throw Error(JSON.stringify({check,errors}));
+    await moved.setViewportSize({width:1366,height:768});
+    await moved.waitForFunction(()=>analysisChart.getWidth()>800);
+    await moved.screenshot({path:path.join(output,'reopened.png')});
+    return check;
+   }finally{await ctx.close();}
+ });
  await run('analysis',async page=>{await page.goto(base+'/templates/chart-analysis.html');await page.waitForFunction(()=>window.__RENDER_READY__,{},{timeout:30000});await page.screenshot({path:path.join(output,'analysis.png'),fullPage:true});return page.locator('#summary').textContent();});
  await run('base-template',async page=>{await page.goto(base+'/templates/base.html');await page.waitForSelector('svg.lucide');return 'base rendered';});
  await browser.close();server.close();const failures=checks.filter(c=>!c.passed);console.log('RESULT',checks.length-failures.length,'/',checks.length);process.exitCode=failures.length?1:0;

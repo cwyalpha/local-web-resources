@@ -1,11 +1,12 @@
 # turndown
 
-- 版本：7.2.4
+- 版本：7.2.5
 - 分类：工具
 - 推荐级别：conditional
 - 状态：available
 - 说明：HTML 转 Markdown
 - 浏览器全局：`TurndownService`
+- 许可：MIT
 
 ## 推荐入口
 
@@ -15,7 +16,7 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/utils/turndown/turndown.min.js` (26.0 KB)
+- `{BASE_URL}/libs/utils/turndown/turndown.min.js` (10.7 KB)
 
 ## 其他文件
 

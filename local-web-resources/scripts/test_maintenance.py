@@ -17,7 +17,7 @@ SERVER=SKILL.parent/'web-resources-server'
 def workspace_temp():
     # An explicit directory also supports Windows sandbox environments whose
     # system TEMP allows creation but denies subsequent child access.
-    parent=Path(os.environ.get('RESOURCE_TEST_TMP',str(Path.cwd()/'.resource-test-tmp'))).resolve()
+    parent=Path(os.environ.get('RESOURCE_TEST_TMP',str(SKILL.parent/'.resource-test-tmp'))).resolve()
     parent.mkdir(parents=True,exist_ok=True)
     return tempfile.TemporaryDirectory(prefix='web-resource-test-',dir=parent)
 
@@ -57,7 +57,7 @@ class MaintenanceTests(unittest.TestCase):
 
     def test_regeneration_preserves_metadata_and_references(self):
         with workspace_temp() as tmp:
-            copy=Path(tmp)/'skill';shutil.copytree(SKILL,copy,ignore=shutil.ignore_patterns('__pycache__'))
+            copy=Path(tmp)/'skill';shutil.copytree(SKILL,copy,ignore=shutil.ignore_patterns('__pycache__', '.resource-test-tmp'))
             expected={p.relative_to(SKILL).as_posix():p.read_bytes() for p in (SKILL/'components').glob('*') if p.is_file()}
             result=run('build_component_index.py','--skill-dir',copy,'--server-dir',SERVER)
             self.assertEqual(result.returncode,0,result.stderr)

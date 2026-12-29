@@ -1,6 +1,19 @@
 {
   "aos": {
-    "version": "2.3.4"
+    "version": "2.3.4",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/animation/aos/aos.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/animation/aos/aos.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "AOS"
   },
   "canvas-confetti": {
     "version": "1.9.4",
@@ -20,10 +33,28 @@
     "version": "2.10.1"
   },
   "gsap": {
-    "version": "3.13.0"
+    "version": "3.15.1",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/animation/gsap/gsap.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "gsap",
+    "note": "使用前核对 GSAP Standard License。先载入核心，再按需加载并注册插件。",
+    "license": "GSAP Standard License"
   },
   "lottie-web": {
-    "version": "5.13.0"
+    "version": "5.13.0",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/animation/lottie-web/lottie.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "lottie"
   },
   "particles.js": {
     "version": "2.0.0"
@@ -32,113 +63,252 @@
     "version": "1.1.2"
   },
   "Chart.js": {
-    "version": "4.5.0"
+    "version": "4.6.4",
+    "license": "MIT"
   },
   "antv-g2": {
-    "version": "5.4.1"
+    "version": "5.4.9",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/charts/antv-g2/g2.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "G2",
+    "license": "MIT"
   },
   "antv-g6": {
-    "version": "5.0.49"
+    "version": "5.1.1",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/charts/antv-g6/g6.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "G6",
+    "note": "全局 G6，按 v5 API 初始化。",
+    "license": "MIT"
   },
   "antv-x6": {
-    "version": "3.1.7"
+    "version": "3.1.8",
+    "license": "MIT"
   },
   "apexcharts": {
-    "version": "5.3.5"
+    "version": "5.3.5",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/charts/apexcharts/apexcharts.min.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/charts/apexcharts/apexcharts.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "ApexCharts",
+    "note": "商用与再分发前核对该版本授权，默认优先 ECharts。",
+    "tier": "license-gated",
+    "status": "license-gated",
+    "license": "ApexCharts dual license"
   },
   "cytoscape": {
-    "version": "3.34.3"
+    "version": "3.35.1",
+    "license": "MIT"
   },
   "d3": {
-    "version": "7.9.0"
+    "version": "7.9.2",
+    "license": "ISC"
   },
   "echarts": {
     "version": "6.1.0"
   },
   "mermaid": {
-    "version": "11.12.0"
+    "version": "11.17.2",
+    "license": "MIT"
   },
   "plotly": {
     "version": "3.7.0"
   },
   "vis-network": {
-    "version": "10.1.0"
+    "version": "10.3.18",
+    "license": "(Apache-2.0 OR MIT)"
   },
   "highlight.js": {
-    "version": "11.11.1"
+    "version": "11.13.0",
+    "license": "BSD-3-Clause"
   },
   "prism": {
     "version": "1.30.0"
   },
   "animate.css": {
-    "version": "4.1.1"
+    "version": "4.1.1",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/css-frameworks/animate.css/animate.min.css",
+        "load": "head"
+      }
+    ]
   },
   "bootstrap": {
-    "version": "5.3.8"
+    "version": "5.3.9",
+    "license": "MIT"
   },
   "bulma": {
-    "version": "1.0.4"
+    "version": "1.0.4",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/css-frameworks/bulma/css/bulma.min.css",
+        "load": "head"
+      }
+    ]
   },
   "modern-normalize": {
-    "version": "3.0.1"
+    "version": "3.0.1",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/css-frameworks/modern-normalize/modern-normalize.min.css",
+        "load": "head"
+      }
+    ]
   },
   "normalize": {
-    "version": "8.0.1"
+    "version": "8.0.1",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/css-frameworks/normalize/normalize.min.css",
+        "load": "head"
+      }
+    ]
   },
   "picocss": {
-    "version": "2.1.1"
+    "version": "2.1.1",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/css-frameworks/picocss/pico.min.css",
+        "load": "head"
+      }
+    ]
   },
   "tailwindcss-browser": {
-    "version": "4.1.13"
+    "version": "4.3.5",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/css-frameworks/tailwindcss-browser/index.global.min.js",
+        "load": "head"
+      }
+    ],
+    "note": "仅限原型，脚本放在 head，避免与已有框架的基础样式冲突。",
+    "license": "MIT"
   },
   "codemirror": {
     "version": "5.65.21"
   },
   "monaco-editor": {
-    "version": "0.53.0"
+    "version": "0.53.0",
+    "note": "当前离线副本只有重命名的 AMD 分片，不能确保 Worker 和语言分包路径有效。编辑代码优先选 CodeMirror。",
+    "status": "unverified"
   },
   "tinymce": {
     "version": "8.1.2",
     "license": "GPL-2.0-or-later OR 商业许可（以随附上游许可为准）"
   },
   "bootstrap-icons": {
-    "version": "1.13.1"
+    "version": "1.13.2",
+    "license": "MIT"
   },
   "font-awesome": {
-    "version": "7.0.1"
+    "version": "7.3.1",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/icons/font-awesome/css/all.min.css",
+        "load": "head"
+      }
+    ],
+    "license": "(CC-BY-4.0 AND OFL-1.1 AND MIT)"
   },
   "lucide": {
-    "version": "1.55.0"
+    "version": "1.96.0",
+    "license": "ISC"
   },
   "material-design-icons": {
-    "version": "4.0.0"
+    "version": "4.0.0",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/icons/material-design-icons/material-icons.css",
+        "load": "head"
+      }
+    ]
   },
   "remixicon": {
-    "version": "4.6.0"
+    "version": "4.9.1",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/icons/remixicon/remixicon.min.css",
+        "load": "head"
+      }
+    ],
+    "note": "此版本使用 Remix Icon License v1.0，见同目录 License。",
+    "license": "Remix Icon License v1.0"
   },
   "tabler-icons": {
-    "version": "3.35.0"
+    "version": "3.63.0",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/icons/tabler-icons/tabler-icons.min.css",
+        "load": "head"
+      }
+    ],
+    "note": "默认使用 tabler-icons.min.css。200-filled 和 300-filled 旧入口仅为兼容保留，使用旧版字形。",
+    "license": null
   },
   "alpinejs": {
-    "version": "3.17.4"
+    "version": "3.17.6",
+    "license": "MIT"
   },
   "crypto-js": {
-    "version": "4.2.0"
+    "version": "4.2.0",
+    "note": "只为已有页面保留，不作为新增页面推荐入口。",
+    "status": "legacy"
   },
   "dayjs": {
     "version": "1.11.23"
   },
   "dompurify": {
-    "version": "3.4.16"
+    "version": "3.5.2",
+    "license": "(MPL-2.0 OR Apache-2.0)"
   },
   "jquery": {
-    "version": "3.7.1"
+    "version": "3.8.0",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/js-core/jquery/jquery.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "jQuery",
+    "license": "MIT"
   },
   "katex": {
     "version": "0.16.47"
   },
   "lodash.js": {
-    "version": "4.17.21"
+    "version": "4.18.1",
+    "license": "MIT"
   },
   "markdown-it": {
     "version": "14.3.2",
@@ -155,10 +325,11 @@
     ]
   },
   "marked": {
-    "version": "16.3.0"
+    "version": "16.4.2",
+    "license": "MIT"
   },
   "vue": {
-    "version": "3.5.43",
+    "version": "3.5.48",
     "category": "JS 核心",
     "desc": "静态页面按需使用 Vue 全局生产构建",
     "tier": "conditional",
@@ -169,7 +340,8 @@
         "path": "libs/js-core/vue/vue.global.prod.js",
         "load": "body-end"
       }
-    ]
+    ],
+    "license": "MIT"
   },
   "Sortable": {
     "version": "1.15.7"
@@ -197,10 +369,32 @@
     "version": "4.0.37"
   },
   "gridstack.js": {
-    "version": "12.3.3"
+    "version": "12.6.0",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/layout/gridstack.js/gridstack.min.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/layout/gridstack.js/gridstack-all.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "GridStack",
+    "license": "MIT"
   },
   "masonry": {
-    "version": "4.2.2"
+    "version": "4.2.2",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/layout/masonry/masonry.pkgd.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "Masonry"
   },
   "reveal.js": {
     "version": "5.2.1",
@@ -297,19 +491,22 @@
     "version": "16.1.1"
   },
   "tabulator-tables": {
-    "version": "6.6.1"
+    "version": "6.7.1",
+    "license": "MIT"
   },
   "choices.js": {
     "version": "11.2.4"
   },
   "cropperjs": {
-    "version": "2.0.0",
+    "version": "2.3.1",
     "global": "Cropper.default",
-    "note": "此 v2 UMD 文件暴露 Cropper 命名空间，构造器为 new Cropper.default(image, options)，不要直接 new Cropper(...)。"
+    "note": "此 v2 UMD 文件暴露 Cropper 命名空间，构造器为 new Cropper.default(image, options)，不要直接 new Cropper(...)。",
+    "license": "MIT"
   },
   "driver.js": {
-    "version": "1.9.0",
-    "note": "v1.9 的 IIFE 全局为 window.driver.js；调用 window.driver.js.driver({...})，不是 window[\"driver.js\"]。"
+    "version": "1.14.0",
+    "note": "v1.14 的 IIFE 全局为 window.driver.js；调用 window.driver.js.driver({...})，不是 window[\"driver.js\"]。",
+    "license": "MIT"
   },
   "flatpickr": {
     "version": "4.6.13"
@@ -318,49 +515,171 @@
     "version": "8.3.2"
   },
   "jstree": {
-    "version": "3.3.17"
+    "version": "3.3.17",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/js-core/jquery/jquery.min.js",
+        "load": "body-end"
+      },
+      {
+        "kind": "css",
+        "path": "libs/ui-components/jstree/themes/default/style.min.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/jstree/jstree.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "jQuery.fn.jstree",
+    "dependencies": [
+      "jquery"
+    ]
   },
   "limonte-sweetalert2": {
     "version": "11.23.0"
   },
   "noUiSlider": {
-    "version": "15.8.1"
+    "version": "15.8.1",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/ui-components/noUiSlider/nouislider.min.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/noUiSlider/nouislider.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "noUiSlider"
   },
   "nprogress": {
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/ui-components/nprogress/nprogress.min.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/nprogress/nprogress.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "NProgress"
   },
   "select2": {
-    "version": "4.0.13"
+    "version": "4.2.0",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/js-core/jquery/jquery.min.js",
+        "load": "body-end"
+      },
+      {
+        "kind": "css",
+        "path": "libs/ui-components/select2/css/select2.min.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/select2/js/select2.min.js",
+        "load": "body-end"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/select2/js/i18n/zh-CN.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "jQuery.fn.select2",
+    "dependencies": [
+      "jquery"
+    ],
+    "license": "MIT"
   },
   "sweetalert2": {
-    "version": "11.23.0"
+    "version": "11.26.43",
+    "license": "MIT"
   },
   "toastr.js": {
-    "version": "2.1.4"
+    "version": "2.1.4",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/js-core/jquery/jquery.min.js",
+        "load": "body-end"
+      },
+      {
+        "kind": "css",
+        "path": "libs/ui-components/toastr.js/toastr.min.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/toastr.js/toastr.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "toastr",
+    "dependencies": [
+      "jquery"
+    ]
   },
   "typed.js": {
-    "version": "2.1.0"
+    "version": "2.1.0",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/ui-components/typed.js/typed.umd.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "Typed"
   },
   "FileSaver.js": {
     "version": "2.0.5"
   },
   "PapaParse": {
-    "version": "5.7.0"
+    "version": "5.7.2",
+    "license": "MIT"
   },
   "clipboard.js": {
-    "version": "2.0.11"
+    "version": "2.0.11",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/utils/clipboard.js/clipboard.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "ClipboardJS"
   },
   "dom-to-image": {
     "version": "2.6.0"
   },
   "fuse.js": {
-    "version": "7.1.0"
+    "version": "7.5.0",
+    "license": "Apache-2.0"
   },
   "html-to-image": {
     "version": "1.11.13"
   },
   "html2canvas": {
-    "version": "1.4.1"
+    "version": "1.4.1",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/utils/html2canvas/html2canvas.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "html2canvas"
   },
   "jspdf": {
     "version": "3.0.4",
@@ -391,16 +710,33 @@
     ]
   },
   "localforage": {
-    "version": "1.10.0"
+    "version": "1.10.0",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/utils/localforage/localforage.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "localforage"
   },
   "qrcodejs": {
     "version": "1.0.0"
   },
   "showdown": {
-    "version": "2.1.0"
+    "version": "2.1.0",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/utils/showdown/showdown.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "showdown",
+    "note": "不可信输入转换后须经 DOMPurify 净化。"
   },
   "signature_pad": {
-    "version": "5.1.4",
+    "version": "5.1.12",
     "category": "工具",
     "desc": "Canvas 手写签名",
     "tier": "conditional",
@@ -411,10 +747,11 @@
         "path": "libs/utils/signature_pad/signature_pad.umd.min.js",
         "load": "body-end"
       }
-    ]
+    ],
+    "license": "MIT"
   },
   "turndown": {
-    "version": "7.2.4",
+    "version": "7.2.5",
     "category": "工具",
     "desc": "HTML 转 Markdown",
     "tier": "conditional",
@@ -425,7 +762,8 @@
         "path": "libs/utils/turndown/turndown.min.js",
         "load": "body-end"
       }
-    ]
+    ],
+    "license": "MIT"
   },
   "xlsx": {
     "version": "0.20.3"
@@ -558,5 +896,214 @@
       }
     ],
     "note": "regular 使用 ph ph-heart；双色使用 ph-duotone ph-heart。只加载实际用到样式的 CSS，字体资源通过相对 URL 加载。"
+  },
+  "heroicons": {
+    "version": "2.2.0",
+    "category": "图标",
+    "desc": "24px 静态 SVG，outline 与 solid 二选一。使用 img 或内联 SVG，非图标字体。",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "svg",
+        "path": "libs/icons/heroicons/24/outline/home.svg",
+        "load": "img"
+      }
+    ],
+    "note": "推荐入口仅列出首页图标。其他名称见同目录 icons.json，按名称替换 home.svg。"
+  },
+  "material-symbols": {
+    "version": "0.51.0",
+    "category": "图标",
+    "desc": "可变字重连字图标，使用 material-symbols-outlined 类。",
+    "license": "Apache-2.0",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/icons/material-symbols/outlined.css",
+        "load": "head"
+      }
+    ]
+  },
+  "floating-ui-core": {
+    "version": "1.8.1",
+    "category": "UI 组件",
+    "desc": "浮层定位计算核心",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/ui-components/floating-ui-core/floating-ui.core.umd.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "FloatingUICore"
+  },
+  "floating-ui-dom": {
+    "version": "1.8.1",
+    "category": "UI 组件",
+    "desc": "DOM 浮层定位和边缘避让",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/ui-components/floating-ui-core/floating-ui.core.umd.min.js",
+        "load": "body-end"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/floating-ui-dom/floating-ui.dom.umd.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "FloatingUIDOM",
+    "dependencies": [
+      "floating-ui-core"
+    ]
+  },
+  "element-plus": {
+    "version": "2.14.10",
+    "category": "UI 组件",
+    "desc": "Vue 3 中文表单、日期和弹窗。注册时传入 locale: ElementPlusLocaleZhCn。",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/js-core/vue/vue.global.prod.js",
+        "load": "body-end"
+      },
+      {
+        "kind": "css",
+        "path": "libs/ui-components/element-plus/index.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/element-plus/index.full.min.js",
+        "load": "body-end"
+      },
+      {
+        "kind": "js",
+        "path": "libs/ui-components/element-plus/locale/zh-cn.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "ElementPlus",
+    "dependencies": [
+      "vue"
+    ]
+  },
+  "interactjs": {
+    "version": "1.10.29",
+    "category": "UI 组件",
+    "desc": "拖拽、尺寸调整与吸附",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/ui-components/interactjs/interact.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "interact"
+  },
+  "lenis": {
+    "version": "1.3.32",
+    "category": "动画",
+    "desc": "滚动平滑处理，注意系统减少动画偏好",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/animation/lenis/lenis.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/animation/lenis/lenis.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "Lenis"
+  },
+  "konva": {
+    "version": "10.14.0",
+    "category": "图形与图像",
+    "desc": "Canvas 多图层编辑和高分辨率导出",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "js",
+        "path": "libs/graphics/konva/konva.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "Konva"
+  },
+  "photoswipe": {
+    "version": "5.4.4",
+    "category": "图形与图像",
+    "desc": "图集灯箱。初始化 PhotoSwipeLightbox 时设置 pswpModule: PhotoSwipe。",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/graphics/photoswipe/photoswipe.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/graphics/photoswipe/umd/photoswipe.umd.min.js",
+        "load": "body-end"
+      },
+      {
+        "kind": "js",
+        "path": "libs/graphics/photoswipe/umd/photoswipe-lightbox.umd.min.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "PhotoSwipeLightbox"
+  },
+  "leaflet": {
+    "version": "1.9.4",
+    "category": "数据可视化",
+    "desc": "本地 GeoJSON 地图。只使用内网授权瓦片或矢量数据。",
+    "license": "BSD-2-Clause",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "css",
+        "path": "libs/charts/leaflet/leaflet.css",
+        "load": "head"
+      },
+      {
+        "kind": "js",
+        "path": "libs/charts/leaflet/leaflet.js",
+        "load": "body-end"
+      }
+    ],
+    "global": "L"
+  },
+  "three": {
+    "version": "0.188.0",
+    "category": "图形与图像",
+    "desc": "ES 模块。控件与 glTF 加载器依赖 importmap 中的 three，见 references/graphics.md。",
+    "license": "MIT",
+    "tier": "specialized",
+    "entrypoints": [
+      {
+        "kind": "module",
+        "path": "libs/graphics/three/build/three.module.js",
+        "load": "import"
+      }
+    ]
   }
 }

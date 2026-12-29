@@ -36,7 +36,7 @@ const result = ecStat.regression('linear', data);
 chart.setOption({ series: [{ type: 'line', data: result.points }] });
 ```
 
-模型示例：$ y = ax + b $
+模型示例：<span id="formula"></span>
     </textarea></section>
     <section><p class="eyebrow">NEXT STEPS</p><h2>让结论进入下一步行动</h2><div class="title-rule"></div><p>确认负责人、时间与评价指标。</p><p class="muted">谢谢 · 欢迎讨论</p></section>
   </div></div>
@@ -47,7 +47,7 @@ chart.setOption({ series: [{ type: 'line', data: result.points }] });
   <script src="{BASE_URL}/libs/layout/reveal.js/plugin/notes/notes.min.js"></script>
   <script src="{BASE_URL}/libs/layout/reveal.js/plugin/search/search.min.js"></script>
   <script src="{BASE_URL}/libs/layout/reveal.js/plugin/zoom/zoom.min.js"></script>
-  <script src="{BASE_URL}/libs/layout/reveal.js/plugin/math/math.min.js"></script>
+  <script src="{BASE_URL}/libs/js-core/katex/katex.min.js"></script>
   <script src="{BASE_URL}/libs/charts/echarts/echarts.min.js"></script>
   <script src="{BASE_URL}/libs/charts/echarts-stat/ecStat.min.js"></script>
   <script src="{BASE_URL}/libs/charts/mermaid/mermaid.min.js"></script>
@@ -67,22 +67,18 @@ chart.setOption({ series: [{ type: 'line', data: result.points }] });
     // Render outside the initially hidden slide so Mermaid can measure labels.
     const rendered=await mermaid.render('process-diagram',diagramSource);
     diagram.innerHTML=rendered.svg;
+    const target=document.getElementById('trend');
     const deck = new Reveal({
       width:1280,height:720,margin:0.06,hash:true,slideNumber:'c/t',transition:'fade',
       pdfSeparateFragments:false,pdfMaxPagesPerSlide:1,
-      plugins:[RevealMarkdown,RevealHighlight,RevealNotes,RevealSearch,RevealZoom,RevealMath.KaTeX],
-      katex:{local:'{BASE_URL}/libs/js-core/katex',extensions:[]}
+      plugins:[RevealMarkdown,RevealHighlight,RevealNotes,RevealSearch,RevealZoom]
     });
     window.deck=deck;
+    const printed=printing ? new Promise(resolve=>deck.on('pdf-ready',resolve)) : Promise.resolve();
     await deck.initialize();
-    await new Promise((resolve,reject)=>{
-      const started=performance.now();
-      function check(){if(document.querySelector('.katex'))return resolve();
-        if(performance.now()-started>10000)return reject(new Error('本地公式渲染超时'));
-        requestAnimationFrame(check);}
-      check();
-    });
-    const target=document.getElementById('trend');
+    await printed;
+    katex.render('y = ax + b', document.getElementById('formula'));
+    await document.fonts.ready;
     const chart=echarts.init(target,null,{renderer:'svg',width:1100,height:360});
     window.trendChart=chart;
     const data=[[1,12],[2,18],[3,17],[4,26],[5,31],[6,35]];

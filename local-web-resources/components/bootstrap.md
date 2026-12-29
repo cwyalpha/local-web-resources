@@ -1,6 +1,6 @@
 # bootstrap
 
-- 版本：5.3.8
+- 版本：5.3.9
 - 分类：CSS 框架
 - 推荐级别：default
 - 状态：available
@@ -23,14 +23,14 @@
 - `{BASE_URL}/libs/css-frameworks/bootstrap/css/bootstrap-reboot.rtl.min.css` (10.0 KB)
 - `{BASE_URL}/libs/css-frameworks/bootstrap/css/bootstrap-utilities.min.css` (83.5 KB)
 - `{BASE_URL}/libs/css-frameworks/bootstrap/css/bootstrap-utilities.rtl.min.css` (83.4 KB)
-- `{BASE_URL}/libs/css-frameworks/bootstrap/css/bootstrap.min.css` (226.7 KB)
-- `{BASE_URL}/libs/css-frameworks/bootstrap/css/bootstrap.rtl.min.css` (226.8 KB)
+- `{BASE_URL}/libs/css-frameworks/bootstrap/css/bootstrap.min.css` (226.9 KB)
+- `{BASE_URL}/libs/css-frameworks/bootstrap/css/bootstrap.rtl.min.css` (227.0 KB)
 
 ## JS 文件
 
-- `{BASE_URL}/libs/css-frameworks/bootstrap/js/bootstrap.bundle.min.js` (78.6 KB)
-- `{BASE_URL}/libs/css-frameworks/bootstrap/js/bootstrap.esm.min.js` (72.1 KB)
-- `{BASE_URL}/libs/css-frameworks/bootstrap/js/bootstrap.min.js` (59.1 KB)
+- `{BASE_URL}/libs/css-frameworks/bootstrap/js/bootstrap.bundle.min.js` (78.8 KB)
+- `{BASE_URL}/libs/css-frameworks/bootstrap/js/bootstrap.esm.min.js` (72.3 KB)
+- `{BASE_URL}/libs/css-frameworks/bootstrap/js/bootstrap.min.js` (59.4 KB)
 
 ## 其他文件
 

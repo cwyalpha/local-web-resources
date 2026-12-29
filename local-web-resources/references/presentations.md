@@ -22,7 +22,7 @@ CSS 顺序：字体 → Reveal reset → Reveal 核心 → 单一主题 → 插�
 | Zoom | `RevealZoom` | Alt+单击放大，Linux 使用 Ctrl+单击 |
 | Math | `RevealMath.KaTeX` | 数学公式；必须配置本地资源 |
 
-公式配置示例（模板内已包含）：
+现有模板在 Markdown 初始化和打印布局完成后直接调用本地 KaTeX 渲染公式，避免打印时插件争用。其他需要自动解析多处公式的页面可选以下插件配置。
 
 ```js
 katex: {

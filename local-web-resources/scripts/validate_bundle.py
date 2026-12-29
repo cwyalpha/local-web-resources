@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
+from distribution import included
 from urllib.parse import unquote, urlsplit
 from validate_resources import documented_paths, css_subresources
 
@@ -15,7 +16,7 @@ def main():
     parser.add_argument('--skip-lock',action='store_true')
     parser.add_argument('--json-output',type=Path)
     args=parser.parse_args();skill=args.skill_dir.resolve();server=args.server_dir.resolve()
-    failures=[]; files={p.relative_to(server).as_posix():p for p in server.rglob('*') if p.is_file()}
+    failures=[]; files={p.relative_to(server).as_posix():p for p in server.rglob('*') if p.is_file() and included(p.relative_to(server))}
     refs=set(documented_paths(skill))
     index=json.loads((skill/'components/index.json').read_text(encoding='utf-8'))
     libraries=[x for v in index['categories'].values() for x in v]

@@ -56,3 +56,8 @@ node "$SKILL_DIR/scripts/render.mjs" echarts \
 - 若输出用于 Word，先生成 PNG、SVG 或 PDF，再交给现有 docx Skill 组装。
 
 完整参数、Markdown fenced block 格式、ready 协议和故障说明见 `references/options.md`。
+
+## 按需查阅
+
+- 高清截图、透明图层与图片批处理见 [图片处理](references/images.md)。
+- 需要标准渲染命令之外的能力时，查阅 [扩展索引](references/extensions.md)。普通网页渲染沿用上面的流程。

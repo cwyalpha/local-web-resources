@@ -1,6 +1,6 @@
 # mermaid
 
-- 版本：11.12.0
+- 版本：11.17.2
 - 分类：数据可视化
 - 推荐级别：common
 - 状态：available
@@ -17,7 +17,7 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/charts/mermaid/mermaid.min.js` (2684.6 KB)
+- `{BASE_URL}/libs/charts/mermaid/mermaid.min.js` (3488.9 KB)
 
 ## 其他文件
 

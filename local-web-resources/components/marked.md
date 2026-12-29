@@ -1,6 +1,6 @@
 # marked
 
-- 版本：16.3.0
+- 版本：16.4.2
 - 分类：JS 核心
 - 推荐级别：common
 - 状态：available
@@ -17,8 +17,8 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/js-core/marked/lib/marked.esm.min.js` (37.8 KB)
-- `{BASE_URL}/libs/js-core/marked/lib/marked.umd.min.js` (38.3 KB)
+- `{BASE_URL}/libs/js-core/marked/lib/marked.esm.min.js` (38.9 KB)
+- `{BASE_URL}/libs/js-core/marked/lib/marked.umd.min.js` (39.6 KB)
 
 ## 其他文件
 

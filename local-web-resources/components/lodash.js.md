@@ -1,6 +1,6 @@
 # lodash.js
 
-- 版本：4.17.21
+- 版本：4.18.1
 - 分类：JS 核心
 - 推荐级别：common
 - 状态：available
@@ -16,9 +16,9 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/js-core/lodash.js/lodash.core.min.js` (12.4 KB)
-- `{BASE_URL}/libs/js-core/lodash.js/lodash.js` (531.3 KB)
-- `{BASE_URL}/libs/js-core/lodash.js/lodash.min.js` (71.3 KB)
+- `{BASE_URL}/libs/js-core/lodash.js/lodash.core.min.js` (13.1 KB)
+- `{BASE_URL}/libs/js-core/lodash.js/lodash.js` (533.1 KB)
+- `{BASE_URL}/libs/js-core/lodash.js/lodash.min.js` (71.5 KB)
 
 ## 其他文件
 

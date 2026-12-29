@@ -10,17 +10,28 @@
         "file": "aos.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/animation/aos/aos.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/animation/aos/aos.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "AOS",
         "dependencies": [],
         "license": null,
         "file_count": 3,
         "size_kb": 40.8,
         "files": [
+          "libs/animation/aos/LICENSE",
           "libs/animation/aos/aos.css",
-          "libs/animation/aos/aos.js",
-          "libs/animation/aos/LICENSE"
+          "libs/animation/aos/aos.js"
         ]
       },
       {
@@ -44,8 +55,8 @@
         "file_count": 2,
         "size_kb": 25.0,
         "files": [
-          "libs/animation/canvas-confetti/confetti.min.js",
-          "libs/animation/canvas-confetti/LICENSE"
+          "libs/animation/canvas-confetti/LICENSE",
+          "libs/animation/canvas-confetti/confetti.min.js"
         ]
       },
       {
@@ -69,35 +80,72 @@
         "file_count": 4,
         "size_kb": 15.6,
         "files": [
+          "libs/animation/countup.js/LICENSE.md",
           "libs/animation/countup.js/countUp.min.js",
           "libs/animation/countup.js/countUp.umd.min.js",
-          "libs/animation/countup.js/LICENSE.md",
           "libs/animation/countup.js/requestAnimationFrame.polyfill.min.js"
         ]
       },
       {
         "name": "gsap",
         "desc": "专业动画引擎。插件: ScrollTrigger.min.js, Draggable.min.js 等",
-        "version": "3.13.0",
+        "version": "3.15.1",
         "file": "gsap.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/animation/gsap/gsap.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "gsap",
         "dependencies": [],
-        "license": null,
+        "license": "GSAP Standard License",
         "file_count": 8,
-        "size_kb": 382.9,
+        "size_kb": 387.3,
         "files": [
           "libs/animation/gsap/Draggable.min.js",
           "libs/animation/gsap/Flip.min.js",
-          "libs/animation/gsap/gsap.js",
-          "libs/animation/gsap/gsap.min.js",
           "libs/animation/gsap/MotionPathPlugin.min.js",
           "libs/animation/gsap/ScrollToPlugin.min.js",
           "libs/animation/gsap/ScrollTrigger.min.js",
-          "libs/animation/gsap/TextPlugin.min.js"
+          "libs/animation/gsap/TextPlugin.min.js",
+          "libs/animation/gsap/gsap.js",
+          "libs/animation/gsap/gsap.min.js"
+        ]
+      },
+      {
+        "name": "lenis",
+        "desc": "滚动平滑处理，注意系统减少动画偏好",
+        "version": "1.3.32",
+        "file": "lenis.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/animation/lenis/lenis.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/animation/lenis/lenis.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "Lenis",
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 3,
+        "size_kb": 25.7,
+        "files": [
+          "libs/animation/lenis/LICENSE",
+          "libs/animation/lenis/lenis.css",
+          "libs/animation/lenis/lenis.min.js"
         ]
       },
       {
@@ -107,9 +155,15 @@
         "file": "lottie-web.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/animation/lottie-web/lottie.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "lottie",
         "dependencies": [],
         "license": null,
         "file_count": 10,
@@ -167,48 +221,87 @@
     ],
     "数据可视化": [
       {
+        "name": "Chart.js",
+        "desc": "轻量图表",
+        "version": "4.6.4",
+        "file": "Chart.js.md",
+        "tier": "conditional",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/charts/Chart.js/chart.umd.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "Chart",
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 4,
+        "size_kb": 662.6,
+        "files": [
+          "libs/charts/Chart.js/LICENSE.md",
+          "libs/charts/Chart.js/chart.min.js",
+          "libs/charts/Chart.js/chart.umd.js",
+          "libs/charts/Chart.js/chart.umd.min.js"
+        ]
+      },
+      {
         "name": "antv-g2",
         "desc": "图形语法图表",
-        "version": "5.4.1",
+        "version": "5.4.9",
         "file": "antv-g2.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/charts/antv-g2/g2.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "G2",
         "dependencies": [],
-        "license": null,
+        "license": "MIT",
         "file_count": 3,
-        "size_kb": 1938.0,
+        "size_kb": 2044.9,
         "files": [
+          "libs/charts/antv-g2/LICENSE",
           "libs/charts/antv-g2/g2.lite.min.js",
-          "libs/charts/antv-g2/g2.min.js",
-          "libs/charts/antv-g2/LICENSE"
+          "libs/charts/antv-g2/g2.min.js"
         ]
       },
       {
         "name": "antv-g6",
         "desc": "图/关系可视化",
-        "version": "5.0.49",
+        "version": "5.1.1",
         "file": "antv-g6.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/charts/antv-g6/g6.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "G6",
         "dependencies": [],
-        "license": null,
+        "license": "MIT",
         "file_count": 2,
-        "size_kb": 1092.7,
+        "size_kb": 1351.9,
         "files": [
-          "libs/charts/antv-g6/g6.min.js",
-          "libs/charts/antv-g6/LICENSE"
+          "libs/charts/antv-g6/LICENSE",
+          "libs/charts/antv-g6/g6.min.js"
         ]
       },
       {
         "name": "antv-x6",
         "desc": "流程图/DAG 编辑器",
-        "version": "3.1.7",
+        "version": "3.1.8",
         "file": "antv-x6.md",
         "tier": "specialized",
         "status": "available",
@@ -224,10 +317,10 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 3,
-        "size_kb": 572.6,
+        "size_kb": 573.1,
         "files": [
-          "libs/charts/antv-x6/index.min.css",
           "libs/charts/antv-x6/LICENSE",
+          "libs/charts/antv-x6/index.min.css",
           "libs/charts/antv-x6/x6.min.js"
         ]
       },
@@ -236,20 +329,31 @@
         "desc": "交互式图表",
         "version": "5.3.5",
         "file": "apexcharts.md",
-        "tier": "conditional",
-        "status": "available",
-        "entrypoints": [],
+        "tier": "license-gated",
+        "status": "license-gated",
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/charts/apexcharts/apexcharts.min.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/charts/apexcharts/apexcharts.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "ApexCharts",
         "dependencies": [],
-        "license": null,
+        "license": "ApexCharts dual license",
         "file_count": 4,
         "size_kb": 584.4,
         "files": [
+          "libs/charts/apexcharts/LICENSE",
           "libs/charts/apexcharts/apexcharts-legend.min.css",
           "libs/charts/apexcharts/apexcharts.min.css",
-          "libs/charts/apexcharts/apexcharts.min.js",
-          "libs/charts/apexcharts/LICENSE"
+          "libs/charts/apexcharts/apexcharts.min.js"
         ]
       },
       {
@@ -273,42 +377,15 @@
         "file_count": 3,
         "size_kb": 1349.8,
         "files": [
+          "libs/charts/arquero/LICENSE",
           "libs/charts/arquero/arquero.min.js",
-          "libs/charts/arquero/arquero.min.js.map",
-          "libs/charts/arquero/LICENSE"
-        ]
-      },
-      {
-        "name": "Chart.js",
-        "desc": "轻量图表",
-        "version": "4.5.0",
-        "file": "Chart.js.md",
-        "tier": "conditional",
-        "status": "available",
-        "entrypoints": [
-          {
-            "kind": "js",
-            "path": "libs/charts/Chart.js/chart.umd.min.js",
-            "load": "body-end"
-          }
-        ],
-        "optional_entrypoints": [],
-        "global": "Chart",
-        "dependencies": [],
-        "license": "MIT",
-        "file_count": 4,
-        "size_kb": 588.2,
-        "files": [
-          "libs/charts/Chart.js/chart.min.js",
-          "libs/charts/Chart.js/chart.umd.js",
-          "libs/charts/Chart.js/chart.umd.min.js",
-          "libs/charts/Chart.js/LICENSE.md"
+          "libs/charts/arquero/arquero.min.js.map"
         ]
       },
       {
         "name": "cytoscape",
         "desc": "图论分析、复杂关系网络与交互",
-        "version": "3.34.3",
+        "version": "3.35.1",
         "file": "cytoscape.md",
         "tier": "specialized",
         "status": "available",
@@ -324,18 +401,18 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 4,
-        "size_kb": 1577.3,
+        "size_kb": 877.2,
         "files": [
+          "libs/charts/cytoscape/LICENSE",
           "libs/charts/cytoscape/cytoscape.min.js",
           "libs/charts/cytoscape/cytoscape.umd.min.js",
-          "libs/charts/cytoscape/LICENSE",
           "libs/charts/cytoscape/license-update.mjs"
         ]
       },
       {
         "name": "d3",
         "desc": "数据驱动可视化",
-        "version": "7.9.0",
+        "version": "7.9.2",
         "file": "d3.md",
         "tier": "common",
         "status": "available",
@@ -351,10 +428,10 @@
         "dependencies": [],
         "license": "ISC",
         "file_count": 2,
-        "size_kb": 273.9,
+        "size_kb": 274.7,
         "files": [
-          "libs/charts/d3/d3.min.js",
-          "libs/charts/d3/LICENSE"
+          "libs/charts/d3/LICENSE",
+          "libs/charts/d3/d3.min.js"
         ]
       },
       {
@@ -385,6 +462,8 @@
         "file_count": 100,
         "size_kb": 19495.7,
         "files": [
+          "libs/charts/echarts/LICENSE",
+          "libs/charts/echarts/NOTICE",
           "libs/charts/echarts/echarts.common.min.js",
           "libs/charts/echarts/echarts.esm.js",
           "libs/charts/echarts/echarts.esm.min.js",
@@ -399,7 +478,6 @@
           "libs/charts/echarts/i18n/langZH-obj.min.js",
           "libs/charts/echarts/i18n/langZH.js",
           "libs/charts/echarts/i18n/langZH.min.js",
-          "libs/charts/echarts/LICENSE",
           "libs/charts/echarts/map/china.js",
           "libs/charts/echarts/map/json/anhui.json",
           "libs/charts/echarts/map/json/aomen.json",
@@ -470,7 +548,6 @@
           "libs/charts/echarts/map/province/yunnan.js",
           "libs/charts/echarts/map/province/zhejiang.js",
           "libs/charts/echarts/map/provinces-index.json",
-          "libs/charts/echarts/NOTICE",
           "libs/charts/echarts/theme/dark.js",
           "libs/charts/echarts/theme/dark.min.js",
           "libs/charts/echarts/theme/infographic.js",
@@ -514,9 +591,45 @@
         ]
       },
       {
+        "name": "leaflet",
+        "desc": "本地 GeoJSON 地图。只使用内网授权瓦片或矢量数据。",
+        "version": "1.9.4",
+        "file": "leaflet.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/charts/leaflet/leaflet.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/charts/leaflet/leaflet.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "L",
+        "dependencies": [],
+        "license": "BSD-2-Clause",
+        "file_count": 8,
+        "size_kb": 166.3,
+        "files": [
+          "libs/charts/leaflet/LICENSE",
+          "libs/charts/leaflet/images/layers-2x.png",
+          "libs/charts/leaflet/images/layers.png",
+          "libs/charts/leaflet/images/marker-icon-2x.png",
+          "libs/charts/leaflet/images/marker-icon.png",
+          "libs/charts/leaflet/images/marker-shadow.png",
+          "libs/charts/leaflet/leaflet.css",
+          "libs/charts/leaflet/leaflet.js"
+        ]
+      },
+      {
         "name": "mermaid",
         "desc": "文本转图表（流程图/时序图/甘特图等）",
-        "version": "11.12.0",
+        "version": "11.17.2",
         "file": "mermaid.md",
         "tier": "common",
         "status": "available",
@@ -532,7 +645,7 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 2,
-        "size_kb": 2685.7,
+        "size_kb": 3490.0,
         "files": [
           "libs/charts/mermaid/LICENSE",
           "libs/charts/mermaid/mermaid.min.js"
@@ -592,7 +705,7 @@
       {
         "name": "vis-network",
         "desc": "快速拓扑/关系网络与物理布局",
-        "version": "10.1.0",
+        "version": "10.3.18",
         "file": "vis-network.md",
         "tier": "specialized",
         "status": "available",
@@ -611,9 +724,9 @@
         "optional_entrypoints": [],
         "global": "vis",
         "dependencies": [],
-        "license": "Apache-2.0 OR MIT",
+        "license": "(Apache-2.0 OR MIT)",
         "file_count": 4,
-        "size_kb": 854.7,
+        "size_kb": 856.0,
         "files": [
           "libs/charts/vis-network/LICENSE-APACHE-2.0",
           "libs/charts/vis-network/LICENSE-MIT",
@@ -651,7 +764,7 @@
       {
         "name": "highlight.js",
         "desc": "代码高亮（推荐）。主题在 styles/ 下，如 github.min.css、github-dark.min.css",
-        "version": "11.11.1",
+        "version": "11.13.0",
         "file": "highlight.js.md",
         "tier": "common",
         "status": "available",
@@ -672,11 +785,11 @@
         "dependencies": [],
         "license": "BSD-3-Clause",
         "file_count": 31,
-        "size_kb": 291.9,
+        "size_kb": 311.7,
         "files": [
+          "libs/code-highlight/highlight.js/LICENSE",
           "libs/code-highlight/highlight.js/es/highlight.min.js",
           "libs/code-highlight/highlight.js/highlight.min.js",
-          "libs/code-highlight/highlight.js/LICENSE",
           "libs/code-highlight/highlight.js/styles/atom-one-dark.css",
           "libs/code-highlight/highlight.js/styles/atom-one-dark.min.css",
           "libs/code-highlight/highlight.js/styles/atom-one-light.css",
@@ -733,6 +846,7 @@
         "file_count": 47,
         "size_kb": 222.7,
         "files": [
+          "libs/code-highlight/prism/LICENSE",
           "libs/code-highlight/prism/components/prism-bash.js",
           "libs/code-highlight/prism/components/prism-bash.min.js",
           "libs/code-highlight/prism/components/prism-c.js",
@@ -763,7 +877,6 @@
           "libs/code-highlight/prism/components/prism-typescript.min.js",
           "libs/code-highlight/prism/components/prism-yaml.js",
           "libs/code-highlight/prism/components/prism-yaml.min.js",
-          "libs/code-highlight/prism/LICENSE",
           "libs/code-highlight/prism/prism.js",
           "libs/code-highlight/prism/prism.min.js",
           "libs/code-highlight/prism/themes/prism-coy.css",
@@ -791,7 +904,13 @@
         "file": "animate.css.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/css-frameworks/animate.css/animate.min.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
@@ -799,15 +918,15 @@
         "file_count": 3,
         "size_kb": 140.1,
         "files": [
+          "libs/css-frameworks/animate.css/LICENSE",
           "libs/css-frameworks/animate.css/animate.compat.min.css",
-          "libs/css-frameworks/animate.css/animate.min.css",
-          "libs/css-frameworks/animate.css/LICENSE"
+          "libs/css-frameworks/animate.css/animate.min.css"
         ]
       },
       {
         "name": "bootstrap",
         "desc": "响应式布局、组件系统",
-        "version": "5.3.8",
+        "version": "5.3.9",
         "file": "bootstrap.md",
         "tier": "default",
         "status": "available",
@@ -828,8 +947,9 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 12,
-        "size_kb": 952.5,
+        "size_kb": 953.6,
         "files": [
+          "libs/css-frameworks/bootstrap/LICENSE",
           "libs/css-frameworks/bootstrap/css/bootstrap-grid.min.css",
           "libs/css-frameworks/bootstrap/css/bootstrap-grid.rtl.min.css",
           "libs/css-frameworks/bootstrap/css/bootstrap-reboot.min.css",
@@ -840,8 +960,7 @@
           "libs/css-frameworks/bootstrap/css/bootstrap.rtl.min.css",
           "libs/css-frameworks/bootstrap/js/bootstrap.bundle.min.js",
           "libs/css-frameworks/bootstrap/js/bootstrap.esm.min.js",
-          "libs/css-frameworks/bootstrap/js/bootstrap.min.js",
-          "libs/css-frameworks/bootstrap/LICENSE"
+          "libs/css-frameworks/bootstrap/js/bootstrap.min.js"
         ]
       },
       {
@@ -851,7 +970,13 @@
         "file": "bulma.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/css-frameworks/bulma/css/bulma.min.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
@@ -859,8 +984,8 @@
         "file_count": 2,
         "size_kb": 663.1,
         "files": [
-          "libs/css-frameworks/bulma/css/bulma.min.css",
-          "libs/css-frameworks/bulma/LICENSE"
+          "libs/css-frameworks/bulma/LICENSE",
+          "libs/css-frameworks/bulma/css/bulma.min.css"
         ]
       },
       {
@@ -870,7 +995,13 @@
         "file": "modern-normalize.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/css-frameworks/modern-normalize/modern-normalize.min.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
@@ -889,7 +1020,13 @@
         "file": "normalize.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/css-frameworks/normalize/normalize.min.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
@@ -908,7 +1045,13 @@
         "file": "picocss.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/css-frameworks/picocss/pico.min.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
@@ -926,20 +1069,26 @@
       {
         "name": "tailwindcss-browser",
         "desc": "原子化 CSS（浏览器版，放在 <head> 中）",
-        "version": "4.1.13",
+        "version": "4.3.5",
         "file": "tailwindcss-browser.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/css-frameworks/tailwindcss-browser/index.global.min.js",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
-        "license": null,
+        "license": "MIT",
         "file_count": 2,
-        "size_kb": 251.2,
+        "size_kb": 281.6,
         "files": [
-          "libs/css-frameworks/tailwindcss-browser/index.global.min.js",
-          "libs/css-frameworks/tailwindcss-browser/LICENSE"
+          "libs/css-frameworks/tailwindcss-browser/LICENSE",
+          "libs/css-frameworks/tailwindcss-browser/index.global.min.js"
         ]
       }
     ],
@@ -970,6 +1119,7 @@
         "file_count": 262,
         "size_kb": 1225.7,
         "files": [
+          "libs/editors/codemirror/LICENSE",
           "libs/editors/codemirror/addon/comment/comment.min.js",
           "libs/editors/codemirror/addon/comment/continuecomment.min.js",
           "libs/editors/codemirror/addon/dialog/dialog.min.css",
@@ -1042,7 +1192,6 @@
           "libs/editors/codemirror/keymap/emacs.min.js",
           "libs/editors/codemirror/keymap/sublime.min.js",
           "libs/editors/codemirror/keymap/vim.min.js",
-          "libs/editors/codemirror/LICENSE",
           "libs/editors/codemirror/mode/apl/apl.min.js",
           "libs/editors/codemirror/mode/asciiarmor/asciiarmor.min.js",
           "libs/editors/codemirror/mode/asn.1/asn.1.min.js",
@@ -1240,7 +1389,7 @@
         "version": "0.53.0",
         "file": "monaco-editor.md",
         "tier": "specialized",
-        "status": "available",
+        "status": "unverified",
         "entrypoints": [],
         "optional_entrypoints": [],
         "global": null,
@@ -1492,11 +1641,105 @@
         ]
       }
     ],
+    "图形与图像": [
+      {
+        "name": "konva",
+        "desc": "Canvas 多图层编辑和高分辨率导出",
+        "version": "10.14.0",
+        "file": "konva.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/graphics/konva/konva.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "Konva",
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 2,
+        "size_kb": 193.7,
+        "files": [
+          "libs/graphics/konva/LICENSE",
+          "libs/graphics/konva/konva.min.js"
+        ]
+      },
+      {
+        "name": "photoswipe",
+        "desc": "图集灯箱。初始化 PhotoSwipeLightbox 时设置 pswpModule: PhotoSwipe。",
+        "version": "5.4.4",
+        "file": "photoswipe.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/graphics/photoswipe/photoswipe.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/graphics/photoswipe/umd/photoswipe.umd.min.js",
+            "load": "body-end"
+          },
+          {
+            "kind": "js",
+            "path": "libs/graphics/photoswipe/umd/photoswipe-lightbox.umd.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "PhotoSwipeLightbox",
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 4,
+        "size_kb": 75.7,
+        "files": [
+          "libs/graphics/photoswipe/LICENSE",
+          "libs/graphics/photoswipe/photoswipe.css",
+          "libs/graphics/photoswipe/umd/photoswipe-lightbox.umd.min.js",
+          "libs/graphics/photoswipe/umd/photoswipe.umd.min.js"
+        ]
+      },
+      {
+        "name": "three",
+        "desc": "ES 模块。控件与 glTF 加载器依赖 importmap 中的 three，见 references/graphics.md。",
+        "version": "0.188.0",
+        "file": "three.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "module",
+            "path": "libs/graphics/three/build/three.module.js",
+            "load": "import"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": null,
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 7,
+        "size_kb": 2335.0,
+        "files": [
+          "libs/graphics/three/LICENSE",
+          "libs/graphics/three/build/three.core.js",
+          "libs/graphics/three/build/three.module.js",
+          "libs/graphics/three/controls/OrbitControls.js",
+          "libs/graphics/three/loaders/GLTFLoader.js",
+          "libs/graphics/three/utils/BufferGeometryUtils.js",
+          "libs/graphics/three/utils/SkeletonUtils.js"
+        ]
+      }
+    ],
     "图标": [
       {
         "name": "bootstrap-icons",
         "desc": "图标库 2000+。用法: <i class=\"bi bi-check\"></i>",
-        "version": "1.13.1",
+        "version": "1.13.2",
         "file": "bootstrap-icons.md",
         "tier": "conditional",
         "status": "available",
@@ -1514,27 +1757,34 @@
         "file_count": 4,
         "size_kb": 393.1,
         "files": [
+          "libs/icons/bootstrap-icons/LICENSE",
           "libs/icons/bootstrap-icons/font/bootstrap-icons.min.css",
           "libs/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff",
-          "libs/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff2",
-          "libs/icons/bootstrap-icons/LICENSE"
+          "libs/icons/bootstrap-icons/font/fonts/bootstrap-icons.woff2"
         ]
       },
       {
         "name": "font-awesome",
         "desc": "图标库 30000+。用法: <i class=\"fa-solid fa-check\"></i>",
-        "version": "7.0.1",
+        "version": "7.3.1",
         "file": "font-awesome.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/icons/font-awesome/css/all.min.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
-        "license": null,
+        "license": "(CC-BY-4.0 AND OFL-1.1 AND MIT)",
         "file_count": 22,
-        "size_kb": 3407.6,
+        "size_kb": 3681.0,
         "files": [
+          "libs/icons/font-awesome/LICENSE.txt",
           "libs/icons/font-awesome/css/all.min.css",
           "libs/icons/font-awesome/css/brands.min.css",
           "libs/icons/font-awesome/css/fontawesome.min.css",
@@ -1552,7 +1802,6 @@
           "libs/icons/font-awesome/js/regular.min.js",
           "libs/icons/font-awesome/js/solid.min.js",
           "libs/icons/font-awesome/js/v4-shims.min.js",
-          "libs/icons/font-awesome/LICENSE.txt",
           "libs/icons/font-awesome/webfonts/fa-brands-400.woff2",
           "libs/icons/font-awesome/webfonts/fa-regular-400.woff2",
           "libs/icons/font-awesome/webfonts/fa-solid-900.woff2",
@@ -1560,9 +1809,682 @@
         ]
       },
       {
+        "name": "heroicons",
+        "desc": "24px 静态 SVG，outline 与 solid 二选一。使用 img 或内联 SVG，非图标字体。",
+        "version": "2.2.0",
+        "file": "heroicons.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "svg",
+            "path": "libs/icons/heroicons/24/outline/home.svg",
+            "load": "img"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": null,
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 650,
+        "size_kb": 352.3,
+        "files": [
+          "libs/icons/heroicons/24/outline/academic-cap.svg",
+          "libs/icons/heroicons/24/outline/adjustments-horizontal.svg",
+          "libs/icons/heroicons/24/outline/adjustments-vertical.svg",
+          "libs/icons/heroicons/24/outline/archive-box-arrow-down.svg",
+          "libs/icons/heroicons/24/outline/archive-box-x-mark.svg",
+          "libs/icons/heroicons/24/outline/archive-box.svg",
+          "libs/icons/heroicons/24/outline/arrow-down-circle.svg",
+          "libs/icons/heroicons/24/outline/arrow-down-left.svg",
+          "libs/icons/heroicons/24/outline/arrow-down-on-square-stack.svg",
+          "libs/icons/heroicons/24/outline/arrow-down-on-square.svg",
+          "libs/icons/heroicons/24/outline/arrow-down-right.svg",
+          "libs/icons/heroicons/24/outline/arrow-down-tray.svg",
+          "libs/icons/heroicons/24/outline/arrow-down.svg",
+          "libs/icons/heroicons/24/outline/arrow-left-circle.svg",
+          "libs/icons/heroicons/24/outline/arrow-left-end-on-rectangle.svg",
+          "libs/icons/heroicons/24/outline/arrow-left-on-rectangle.svg",
+          "libs/icons/heroicons/24/outline/arrow-left-start-on-rectangle.svg",
+          "libs/icons/heroicons/24/outline/arrow-left.svg",
+          "libs/icons/heroicons/24/outline/arrow-long-down.svg",
+          "libs/icons/heroicons/24/outline/arrow-long-left.svg",
+          "libs/icons/heroicons/24/outline/arrow-long-right.svg",
+          "libs/icons/heroicons/24/outline/arrow-long-up.svg",
+          "libs/icons/heroicons/24/outline/arrow-path-rounded-square.svg",
+          "libs/icons/heroicons/24/outline/arrow-path.svg",
+          "libs/icons/heroicons/24/outline/arrow-right-circle.svg",
+          "libs/icons/heroicons/24/outline/arrow-right-end-on-rectangle.svg",
+          "libs/icons/heroicons/24/outline/arrow-right-on-rectangle.svg",
+          "libs/icons/heroicons/24/outline/arrow-right-start-on-rectangle.svg",
+          "libs/icons/heroicons/24/outline/arrow-right.svg",
+          "libs/icons/heroicons/24/outline/arrow-small-down.svg",
+          "libs/icons/heroicons/24/outline/arrow-small-left.svg",
+          "libs/icons/heroicons/24/outline/arrow-small-right.svg",
+          "libs/icons/heroicons/24/outline/arrow-small-up.svg",
+          "libs/icons/heroicons/24/outline/arrow-top-right-on-square.svg",
+          "libs/icons/heroicons/24/outline/arrow-trending-down.svg",
+          "libs/icons/heroicons/24/outline/arrow-trending-up.svg",
+          "libs/icons/heroicons/24/outline/arrow-turn-down-left.svg",
+          "libs/icons/heroicons/24/outline/arrow-turn-down-right.svg",
+          "libs/icons/heroicons/24/outline/arrow-turn-left-down.svg",
+          "libs/icons/heroicons/24/outline/arrow-turn-left-up.svg",
+          "libs/icons/heroicons/24/outline/arrow-turn-right-down.svg",
+          "libs/icons/heroicons/24/outline/arrow-turn-right-up.svg",
+          "libs/icons/heroicons/24/outline/arrow-turn-up-left.svg",
+          "libs/icons/heroicons/24/outline/arrow-turn-up-right.svg",
+          "libs/icons/heroicons/24/outline/arrow-up-circle.svg",
+          "libs/icons/heroicons/24/outline/arrow-up-left.svg",
+          "libs/icons/heroicons/24/outline/arrow-up-on-square-stack.svg",
+          "libs/icons/heroicons/24/outline/arrow-up-on-square.svg",
+          "libs/icons/heroicons/24/outline/arrow-up-right.svg",
+          "libs/icons/heroicons/24/outline/arrow-up-tray.svg",
+          "libs/icons/heroicons/24/outline/arrow-up.svg",
+          "libs/icons/heroicons/24/outline/arrow-uturn-down.svg",
+          "libs/icons/heroicons/24/outline/arrow-uturn-left.svg",
+          "libs/icons/heroicons/24/outline/arrow-uturn-right.svg",
+          "libs/icons/heroicons/24/outline/arrow-uturn-up.svg",
+          "libs/icons/heroicons/24/outline/arrows-pointing-in.svg",
+          "libs/icons/heroicons/24/outline/arrows-pointing-out.svg",
+          "libs/icons/heroicons/24/outline/arrows-right-left.svg",
+          "libs/icons/heroicons/24/outline/arrows-up-down.svg",
+          "libs/icons/heroicons/24/outline/at-symbol.svg",
+          "libs/icons/heroicons/24/outline/backspace.svg",
+          "libs/icons/heroicons/24/outline/backward.svg",
+          "libs/icons/heroicons/24/outline/banknotes.svg",
+          "libs/icons/heroicons/24/outline/bars-2.svg",
+          "libs/icons/heroicons/24/outline/bars-3-bottom-left.svg",
+          "libs/icons/heroicons/24/outline/bars-3-bottom-right.svg",
+          "libs/icons/heroicons/24/outline/bars-3-center-left.svg",
+          "libs/icons/heroicons/24/outline/bars-3.svg",
+          "libs/icons/heroicons/24/outline/bars-4.svg",
+          "libs/icons/heroicons/24/outline/bars-arrow-down.svg",
+          "libs/icons/heroicons/24/outline/bars-arrow-up.svg",
+          "libs/icons/heroicons/24/outline/battery-0.svg",
+          "libs/icons/heroicons/24/outline/battery-100.svg",
+          "libs/icons/heroicons/24/outline/battery-50.svg",
+          "libs/icons/heroicons/24/outline/beaker.svg",
+          "libs/icons/heroicons/24/outline/bell-alert.svg",
+          "libs/icons/heroicons/24/outline/bell-slash.svg",
+          "libs/icons/heroicons/24/outline/bell-snooze.svg",
+          "libs/icons/heroicons/24/outline/bell.svg",
+          "libs/icons/heroicons/24/outline/bold.svg",
+          "libs/icons/heroicons/24/outline/bolt-slash.svg",
+          "libs/icons/heroicons/24/outline/bolt.svg",
+          "libs/icons/heroicons/24/outline/book-open.svg",
+          "libs/icons/heroicons/24/outline/bookmark-slash.svg",
+          "libs/icons/heroicons/24/outline/bookmark-square.svg",
+          "libs/icons/heroicons/24/outline/bookmark.svg",
+          "libs/icons/heroicons/24/outline/briefcase.svg",
+          "libs/icons/heroicons/24/outline/bug-ant.svg",
+          "libs/icons/heroicons/24/outline/building-library.svg",
+          "libs/icons/heroicons/24/outline/building-office-2.svg",
+          "libs/icons/heroicons/24/outline/building-office.svg",
+          "libs/icons/heroicons/24/outline/building-storefront.svg",
+          "libs/icons/heroicons/24/outline/cake.svg",
+          "libs/icons/heroicons/24/outline/calculator.svg",
+          "libs/icons/heroicons/24/outline/calendar-date-range.svg",
+          "libs/icons/heroicons/24/outline/calendar-days.svg",
+          "libs/icons/heroicons/24/outline/calendar.svg",
+          "libs/icons/heroicons/24/outline/camera.svg",
+          "libs/icons/heroicons/24/outline/chart-bar-square.svg",
+          "libs/icons/heroicons/24/outline/chart-bar.svg",
+          "libs/icons/heroicons/24/outline/chart-pie.svg",
+          "libs/icons/heroicons/24/outline/chat-bubble-bottom-center-text.svg",
+          "libs/icons/heroicons/24/outline/chat-bubble-bottom-center.svg",
+          "libs/icons/heroicons/24/outline/chat-bubble-left-ellipsis.svg",
+          "libs/icons/heroicons/24/outline/chat-bubble-left-right.svg",
+          "libs/icons/heroicons/24/outline/chat-bubble-left.svg",
+          "libs/icons/heroicons/24/outline/chat-bubble-oval-left-ellipsis.svg",
+          "libs/icons/heroicons/24/outline/chat-bubble-oval-left.svg",
+          "libs/icons/heroicons/24/outline/check-badge.svg",
+          "libs/icons/heroicons/24/outline/check-circle.svg",
+          "libs/icons/heroicons/24/outline/check.svg",
+          "libs/icons/heroicons/24/outline/chevron-double-down.svg",
+          "libs/icons/heroicons/24/outline/chevron-double-left.svg",
+          "libs/icons/heroicons/24/outline/chevron-double-right.svg",
+          "libs/icons/heroicons/24/outline/chevron-double-up.svg",
+          "libs/icons/heroicons/24/outline/chevron-down.svg",
+          "libs/icons/heroicons/24/outline/chevron-left.svg",
+          "libs/icons/heroicons/24/outline/chevron-right.svg",
+          "libs/icons/heroicons/24/outline/chevron-up-down.svg",
+          "libs/icons/heroicons/24/outline/chevron-up.svg",
+          "libs/icons/heroicons/24/outline/circle-stack.svg",
+          "libs/icons/heroicons/24/outline/clipboard-document-check.svg",
+          "libs/icons/heroicons/24/outline/clipboard-document-list.svg",
+          "libs/icons/heroicons/24/outline/clipboard-document.svg",
+          "libs/icons/heroicons/24/outline/clipboard.svg",
+          "libs/icons/heroicons/24/outline/clock.svg",
+          "libs/icons/heroicons/24/outline/cloud-arrow-down.svg",
+          "libs/icons/heroicons/24/outline/cloud-arrow-up.svg",
+          "libs/icons/heroicons/24/outline/cloud.svg",
+          "libs/icons/heroicons/24/outline/code-bracket-square.svg",
+          "libs/icons/heroicons/24/outline/code-bracket.svg",
+          "libs/icons/heroicons/24/outline/cog-6-tooth.svg",
+          "libs/icons/heroicons/24/outline/cog-8-tooth.svg",
+          "libs/icons/heroicons/24/outline/cog.svg",
+          "libs/icons/heroicons/24/outline/command-line.svg",
+          "libs/icons/heroicons/24/outline/computer-desktop.svg",
+          "libs/icons/heroicons/24/outline/cpu-chip.svg",
+          "libs/icons/heroicons/24/outline/credit-card.svg",
+          "libs/icons/heroicons/24/outline/cube-transparent.svg",
+          "libs/icons/heroicons/24/outline/cube.svg",
+          "libs/icons/heroicons/24/outline/currency-bangladeshi.svg",
+          "libs/icons/heroicons/24/outline/currency-dollar.svg",
+          "libs/icons/heroicons/24/outline/currency-euro.svg",
+          "libs/icons/heroicons/24/outline/currency-pound.svg",
+          "libs/icons/heroicons/24/outline/currency-rupee.svg",
+          "libs/icons/heroicons/24/outline/currency-yen.svg",
+          "libs/icons/heroicons/24/outline/cursor-arrow-rays.svg",
+          "libs/icons/heroicons/24/outline/cursor-arrow-ripple.svg",
+          "libs/icons/heroicons/24/outline/device-phone-mobile.svg",
+          "libs/icons/heroicons/24/outline/device-tablet.svg",
+          "libs/icons/heroicons/24/outline/divide.svg",
+          "libs/icons/heroicons/24/outline/document-arrow-down.svg",
+          "libs/icons/heroicons/24/outline/document-arrow-up.svg",
+          "libs/icons/heroicons/24/outline/document-chart-bar.svg",
+          "libs/icons/heroicons/24/outline/document-check.svg",
+          "libs/icons/heroicons/24/outline/document-currency-bangladeshi.svg",
+          "libs/icons/heroicons/24/outline/document-currency-dollar.svg",
+          "libs/icons/heroicons/24/outline/document-currency-euro.svg",
+          "libs/icons/heroicons/24/outline/document-currency-pound.svg",
+          "libs/icons/heroicons/24/outline/document-currency-rupee.svg",
+          "libs/icons/heroicons/24/outline/document-currency-yen.svg",
+          "libs/icons/heroicons/24/outline/document-duplicate.svg",
+          "libs/icons/heroicons/24/outline/document-magnifying-glass.svg",
+          "libs/icons/heroicons/24/outline/document-minus.svg",
+          "libs/icons/heroicons/24/outline/document-plus.svg",
+          "libs/icons/heroicons/24/outline/document-text.svg",
+          "libs/icons/heroicons/24/outline/document.svg",
+          "libs/icons/heroicons/24/outline/ellipsis-horizontal-circle.svg",
+          "libs/icons/heroicons/24/outline/ellipsis-horizontal.svg",
+          "libs/icons/heroicons/24/outline/ellipsis-vertical.svg",
+          "libs/icons/heroicons/24/outline/envelope-open.svg",
+          "libs/icons/heroicons/24/outline/envelope.svg",
+          "libs/icons/heroicons/24/outline/equals.svg",
+          "libs/icons/heroicons/24/outline/exclamation-circle.svg",
+          "libs/icons/heroicons/24/outline/exclamation-triangle.svg",
+          "libs/icons/heroicons/24/outline/eye-dropper.svg",
+          "libs/icons/heroicons/24/outline/eye-slash.svg",
+          "libs/icons/heroicons/24/outline/eye.svg",
+          "libs/icons/heroicons/24/outline/face-frown.svg",
+          "libs/icons/heroicons/24/outline/face-smile.svg",
+          "libs/icons/heroicons/24/outline/film.svg",
+          "libs/icons/heroicons/24/outline/finger-print.svg",
+          "libs/icons/heroicons/24/outline/fire.svg",
+          "libs/icons/heroicons/24/outline/flag.svg",
+          "libs/icons/heroicons/24/outline/folder-arrow-down.svg",
+          "libs/icons/heroicons/24/outline/folder-minus.svg",
+          "libs/icons/heroicons/24/outline/folder-open.svg",
+          "libs/icons/heroicons/24/outline/folder-plus.svg",
+          "libs/icons/heroicons/24/outline/folder.svg",
+          "libs/icons/heroicons/24/outline/forward.svg",
+          "libs/icons/heroicons/24/outline/funnel.svg",
+          "libs/icons/heroicons/24/outline/gif.svg",
+          "libs/icons/heroicons/24/outline/gift-top.svg",
+          "libs/icons/heroicons/24/outline/gift.svg",
+          "libs/icons/heroicons/24/outline/globe-alt.svg",
+          "libs/icons/heroicons/24/outline/globe-americas.svg",
+          "libs/icons/heroicons/24/outline/globe-asia-australia.svg",
+          "libs/icons/heroicons/24/outline/globe-europe-africa.svg",
+          "libs/icons/heroicons/24/outline/h1.svg",
+          "libs/icons/heroicons/24/outline/h2.svg",
+          "libs/icons/heroicons/24/outline/h3.svg",
+          "libs/icons/heroicons/24/outline/hand-raised.svg",
+          "libs/icons/heroicons/24/outline/hand-thumb-down.svg",
+          "libs/icons/heroicons/24/outline/hand-thumb-up.svg",
+          "libs/icons/heroicons/24/outline/hashtag.svg",
+          "libs/icons/heroicons/24/outline/heart.svg",
+          "libs/icons/heroicons/24/outline/home-modern.svg",
+          "libs/icons/heroicons/24/outline/home.svg",
+          "libs/icons/heroicons/24/outline/identification.svg",
+          "libs/icons/heroicons/24/outline/inbox-arrow-down.svg",
+          "libs/icons/heroicons/24/outline/inbox-stack.svg",
+          "libs/icons/heroicons/24/outline/inbox.svg",
+          "libs/icons/heroicons/24/outline/information-circle.svg",
+          "libs/icons/heroicons/24/outline/italic.svg",
+          "libs/icons/heroicons/24/outline/key.svg",
+          "libs/icons/heroicons/24/outline/language.svg",
+          "libs/icons/heroicons/24/outline/lifebuoy.svg",
+          "libs/icons/heroicons/24/outline/light-bulb.svg",
+          "libs/icons/heroicons/24/outline/link-slash.svg",
+          "libs/icons/heroicons/24/outline/link.svg",
+          "libs/icons/heroicons/24/outline/list-bullet.svg",
+          "libs/icons/heroicons/24/outline/lock-closed.svg",
+          "libs/icons/heroicons/24/outline/lock-open.svg",
+          "libs/icons/heroicons/24/outline/magnifying-glass-circle.svg",
+          "libs/icons/heroicons/24/outline/magnifying-glass-minus.svg",
+          "libs/icons/heroicons/24/outline/magnifying-glass-plus.svg",
+          "libs/icons/heroicons/24/outline/magnifying-glass.svg",
+          "libs/icons/heroicons/24/outline/map-pin.svg",
+          "libs/icons/heroicons/24/outline/map.svg",
+          "libs/icons/heroicons/24/outline/megaphone.svg",
+          "libs/icons/heroicons/24/outline/microphone.svg",
+          "libs/icons/heroicons/24/outline/minus-circle.svg",
+          "libs/icons/heroicons/24/outline/minus-small.svg",
+          "libs/icons/heroicons/24/outline/minus.svg",
+          "libs/icons/heroicons/24/outline/moon.svg",
+          "libs/icons/heroicons/24/outline/musical-note.svg",
+          "libs/icons/heroicons/24/outline/newspaper.svg",
+          "libs/icons/heroicons/24/outline/no-symbol.svg",
+          "libs/icons/heroicons/24/outline/numbered-list.svg",
+          "libs/icons/heroicons/24/outline/paint-brush.svg",
+          "libs/icons/heroicons/24/outline/paper-airplane.svg",
+          "libs/icons/heroicons/24/outline/paper-clip.svg",
+          "libs/icons/heroicons/24/outline/pause-circle.svg",
+          "libs/icons/heroicons/24/outline/pause.svg",
+          "libs/icons/heroicons/24/outline/pencil-square.svg",
+          "libs/icons/heroicons/24/outline/pencil.svg",
+          "libs/icons/heroicons/24/outline/percent-badge.svg",
+          "libs/icons/heroicons/24/outline/phone-arrow-down-left.svg",
+          "libs/icons/heroicons/24/outline/phone-arrow-up-right.svg",
+          "libs/icons/heroicons/24/outline/phone-x-mark.svg",
+          "libs/icons/heroicons/24/outline/phone.svg",
+          "libs/icons/heroicons/24/outline/photo.svg",
+          "libs/icons/heroicons/24/outline/play-circle.svg",
+          "libs/icons/heroicons/24/outline/play-pause.svg",
+          "libs/icons/heroicons/24/outline/play.svg",
+          "libs/icons/heroicons/24/outline/plus-circle.svg",
+          "libs/icons/heroicons/24/outline/plus-small.svg",
+          "libs/icons/heroicons/24/outline/plus.svg",
+          "libs/icons/heroicons/24/outline/power.svg",
+          "libs/icons/heroicons/24/outline/presentation-chart-bar.svg",
+          "libs/icons/heroicons/24/outline/presentation-chart-line.svg",
+          "libs/icons/heroicons/24/outline/printer.svg",
+          "libs/icons/heroicons/24/outline/puzzle-piece.svg",
+          "libs/icons/heroicons/24/outline/qr-code.svg",
+          "libs/icons/heroicons/24/outline/question-mark-circle.svg",
+          "libs/icons/heroicons/24/outline/queue-list.svg",
+          "libs/icons/heroicons/24/outline/radio.svg",
+          "libs/icons/heroicons/24/outline/receipt-percent.svg",
+          "libs/icons/heroicons/24/outline/receipt-refund.svg",
+          "libs/icons/heroicons/24/outline/rectangle-group.svg",
+          "libs/icons/heroicons/24/outline/rectangle-stack.svg",
+          "libs/icons/heroicons/24/outline/rocket-launch.svg",
+          "libs/icons/heroicons/24/outline/rss.svg",
+          "libs/icons/heroicons/24/outline/scale.svg",
+          "libs/icons/heroicons/24/outline/scissors.svg",
+          "libs/icons/heroicons/24/outline/server-stack.svg",
+          "libs/icons/heroicons/24/outline/server.svg",
+          "libs/icons/heroicons/24/outline/share.svg",
+          "libs/icons/heroicons/24/outline/shield-check.svg",
+          "libs/icons/heroicons/24/outline/shield-exclamation.svg",
+          "libs/icons/heroicons/24/outline/shopping-bag.svg",
+          "libs/icons/heroicons/24/outline/shopping-cart.svg",
+          "libs/icons/heroicons/24/outline/signal-slash.svg",
+          "libs/icons/heroicons/24/outline/signal.svg",
+          "libs/icons/heroicons/24/outline/slash.svg",
+          "libs/icons/heroicons/24/outline/sparkles.svg",
+          "libs/icons/heroicons/24/outline/speaker-wave.svg",
+          "libs/icons/heroicons/24/outline/speaker-x-mark.svg",
+          "libs/icons/heroicons/24/outline/square-2-stack.svg",
+          "libs/icons/heroicons/24/outline/square-3-stack-3d.svg",
+          "libs/icons/heroicons/24/outline/squares-2x2.svg",
+          "libs/icons/heroicons/24/outline/squares-plus.svg",
+          "libs/icons/heroicons/24/outline/star.svg",
+          "libs/icons/heroicons/24/outline/stop-circle.svg",
+          "libs/icons/heroicons/24/outline/stop.svg",
+          "libs/icons/heroicons/24/outline/strikethrough.svg",
+          "libs/icons/heroicons/24/outline/sun.svg",
+          "libs/icons/heroicons/24/outline/swatch.svg",
+          "libs/icons/heroicons/24/outline/table-cells.svg",
+          "libs/icons/heroicons/24/outline/tag.svg",
+          "libs/icons/heroicons/24/outline/ticket.svg",
+          "libs/icons/heroicons/24/outline/trash.svg",
+          "libs/icons/heroicons/24/outline/trophy.svg",
+          "libs/icons/heroicons/24/outline/truck.svg",
+          "libs/icons/heroicons/24/outline/tv.svg",
+          "libs/icons/heroicons/24/outline/underline.svg",
+          "libs/icons/heroicons/24/outline/user-circle.svg",
+          "libs/icons/heroicons/24/outline/user-group.svg",
+          "libs/icons/heroicons/24/outline/user-minus.svg",
+          "libs/icons/heroicons/24/outline/user-plus.svg",
+          "libs/icons/heroicons/24/outline/user.svg",
+          "libs/icons/heroicons/24/outline/users.svg",
+          "libs/icons/heroicons/24/outline/variable.svg",
+          "libs/icons/heroicons/24/outline/video-camera-slash.svg",
+          "libs/icons/heroicons/24/outline/video-camera.svg",
+          "libs/icons/heroicons/24/outline/view-columns.svg",
+          "libs/icons/heroicons/24/outline/viewfinder-circle.svg",
+          "libs/icons/heroicons/24/outline/wallet.svg",
+          "libs/icons/heroicons/24/outline/wifi.svg",
+          "libs/icons/heroicons/24/outline/window.svg",
+          "libs/icons/heroicons/24/outline/wrench-screwdriver.svg",
+          "libs/icons/heroicons/24/outline/wrench.svg",
+          "libs/icons/heroicons/24/outline/x-circle.svg",
+          "libs/icons/heroicons/24/outline/x-mark.svg",
+          "libs/icons/heroicons/24/solid/academic-cap.svg",
+          "libs/icons/heroicons/24/solid/adjustments-horizontal.svg",
+          "libs/icons/heroicons/24/solid/adjustments-vertical.svg",
+          "libs/icons/heroicons/24/solid/archive-box-arrow-down.svg",
+          "libs/icons/heroicons/24/solid/archive-box-x-mark.svg",
+          "libs/icons/heroicons/24/solid/archive-box.svg",
+          "libs/icons/heroicons/24/solid/arrow-down-circle.svg",
+          "libs/icons/heroicons/24/solid/arrow-down-left.svg",
+          "libs/icons/heroicons/24/solid/arrow-down-on-square-stack.svg",
+          "libs/icons/heroicons/24/solid/arrow-down-on-square.svg",
+          "libs/icons/heroicons/24/solid/arrow-down-right.svg",
+          "libs/icons/heroicons/24/solid/arrow-down-tray.svg",
+          "libs/icons/heroicons/24/solid/arrow-down.svg",
+          "libs/icons/heroicons/24/solid/arrow-left-circle.svg",
+          "libs/icons/heroicons/24/solid/arrow-left-end-on-rectangle.svg",
+          "libs/icons/heroicons/24/solid/arrow-left-on-rectangle.svg",
+          "libs/icons/heroicons/24/solid/arrow-left-start-on-rectangle.svg",
+          "libs/icons/heroicons/24/solid/arrow-left.svg",
+          "libs/icons/heroicons/24/solid/arrow-long-down.svg",
+          "libs/icons/heroicons/24/solid/arrow-long-left.svg",
+          "libs/icons/heroicons/24/solid/arrow-long-right.svg",
+          "libs/icons/heroicons/24/solid/arrow-long-up.svg",
+          "libs/icons/heroicons/24/solid/arrow-path-rounded-square.svg",
+          "libs/icons/heroicons/24/solid/arrow-path.svg",
+          "libs/icons/heroicons/24/solid/arrow-right-circle.svg",
+          "libs/icons/heroicons/24/solid/arrow-right-end-on-rectangle.svg",
+          "libs/icons/heroicons/24/solid/arrow-right-on-rectangle.svg",
+          "libs/icons/heroicons/24/solid/arrow-right-start-on-rectangle.svg",
+          "libs/icons/heroicons/24/solid/arrow-right.svg",
+          "libs/icons/heroicons/24/solid/arrow-small-down.svg",
+          "libs/icons/heroicons/24/solid/arrow-small-left.svg",
+          "libs/icons/heroicons/24/solid/arrow-small-right.svg",
+          "libs/icons/heroicons/24/solid/arrow-small-up.svg",
+          "libs/icons/heroicons/24/solid/arrow-top-right-on-square.svg",
+          "libs/icons/heroicons/24/solid/arrow-trending-down.svg",
+          "libs/icons/heroicons/24/solid/arrow-trending-up.svg",
+          "libs/icons/heroicons/24/solid/arrow-turn-down-left.svg",
+          "libs/icons/heroicons/24/solid/arrow-turn-down-right.svg",
+          "libs/icons/heroicons/24/solid/arrow-turn-left-down.svg",
+          "libs/icons/heroicons/24/solid/arrow-turn-left-up.svg",
+          "libs/icons/heroicons/24/solid/arrow-turn-right-down.svg",
+          "libs/icons/heroicons/24/solid/arrow-turn-right-up.svg",
+          "libs/icons/heroicons/24/solid/arrow-turn-up-left.svg",
+          "libs/icons/heroicons/24/solid/arrow-turn-up-right.svg",
+          "libs/icons/heroicons/24/solid/arrow-up-circle.svg",
+          "libs/icons/heroicons/24/solid/arrow-up-left.svg",
+          "libs/icons/heroicons/24/solid/arrow-up-on-square-stack.svg",
+          "libs/icons/heroicons/24/solid/arrow-up-on-square.svg",
+          "libs/icons/heroicons/24/solid/arrow-up-right.svg",
+          "libs/icons/heroicons/24/solid/arrow-up-tray.svg",
+          "libs/icons/heroicons/24/solid/arrow-up.svg",
+          "libs/icons/heroicons/24/solid/arrow-uturn-down.svg",
+          "libs/icons/heroicons/24/solid/arrow-uturn-left.svg",
+          "libs/icons/heroicons/24/solid/arrow-uturn-right.svg",
+          "libs/icons/heroicons/24/solid/arrow-uturn-up.svg",
+          "libs/icons/heroicons/24/solid/arrows-pointing-in.svg",
+          "libs/icons/heroicons/24/solid/arrows-pointing-out.svg",
+          "libs/icons/heroicons/24/solid/arrows-right-left.svg",
+          "libs/icons/heroicons/24/solid/arrows-up-down.svg",
+          "libs/icons/heroicons/24/solid/at-symbol.svg",
+          "libs/icons/heroicons/24/solid/backspace.svg",
+          "libs/icons/heroicons/24/solid/backward.svg",
+          "libs/icons/heroicons/24/solid/banknotes.svg",
+          "libs/icons/heroicons/24/solid/bars-2.svg",
+          "libs/icons/heroicons/24/solid/bars-3-bottom-left.svg",
+          "libs/icons/heroicons/24/solid/bars-3-bottom-right.svg",
+          "libs/icons/heroicons/24/solid/bars-3-center-left.svg",
+          "libs/icons/heroicons/24/solid/bars-3.svg",
+          "libs/icons/heroicons/24/solid/bars-4.svg",
+          "libs/icons/heroicons/24/solid/bars-arrow-down.svg",
+          "libs/icons/heroicons/24/solid/bars-arrow-up.svg",
+          "libs/icons/heroicons/24/solid/battery-0.svg",
+          "libs/icons/heroicons/24/solid/battery-100.svg",
+          "libs/icons/heroicons/24/solid/battery-50.svg",
+          "libs/icons/heroicons/24/solid/beaker.svg",
+          "libs/icons/heroicons/24/solid/bell-alert.svg",
+          "libs/icons/heroicons/24/solid/bell-slash.svg",
+          "libs/icons/heroicons/24/solid/bell-snooze.svg",
+          "libs/icons/heroicons/24/solid/bell.svg",
+          "libs/icons/heroicons/24/solid/bold.svg",
+          "libs/icons/heroicons/24/solid/bolt-slash.svg",
+          "libs/icons/heroicons/24/solid/bolt.svg",
+          "libs/icons/heroicons/24/solid/book-open.svg",
+          "libs/icons/heroicons/24/solid/bookmark-slash.svg",
+          "libs/icons/heroicons/24/solid/bookmark-square.svg",
+          "libs/icons/heroicons/24/solid/bookmark.svg",
+          "libs/icons/heroicons/24/solid/briefcase.svg",
+          "libs/icons/heroicons/24/solid/bug-ant.svg",
+          "libs/icons/heroicons/24/solid/building-library.svg",
+          "libs/icons/heroicons/24/solid/building-office-2.svg",
+          "libs/icons/heroicons/24/solid/building-office.svg",
+          "libs/icons/heroicons/24/solid/building-storefront.svg",
+          "libs/icons/heroicons/24/solid/cake.svg",
+          "libs/icons/heroicons/24/solid/calculator.svg",
+          "libs/icons/heroicons/24/solid/calendar-date-range.svg",
+          "libs/icons/heroicons/24/solid/calendar-days.svg",
+          "libs/icons/heroicons/24/solid/calendar.svg",
+          "libs/icons/heroicons/24/solid/camera.svg",
+          "libs/icons/heroicons/24/solid/chart-bar-square.svg",
+          "libs/icons/heroicons/24/solid/chart-bar.svg",
+          "libs/icons/heroicons/24/solid/chart-pie.svg",
+          "libs/icons/heroicons/24/solid/chat-bubble-bottom-center-text.svg",
+          "libs/icons/heroicons/24/solid/chat-bubble-bottom-center.svg",
+          "libs/icons/heroicons/24/solid/chat-bubble-left-ellipsis.svg",
+          "libs/icons/heroicons/24/solid/chat-bubble-left-right.svg",
+          "libs/icons/heroicons/24/solid/chat-bubble-left.svg",
+          "libs/icons/heroicons/24/solid/chat-bubble-oval-left-ellipsis.svg",
+          "libs/icons/heroicons/24/solid/chat-bubble-oval-left.svg",
+          "libs/icons/heroicons/24/solid/check-badge.svg",
+          "libs/icons/heroicons/24/solid/check-circle.svg",
+          "libs/icons/heroicons/24/solid/check.svg",
+          "libs/icons/heroicons/24/solid/chevron-double-down.svg",
+          "libs/icons/heroicons/24/solid/chevron-double-left.svg",
+          "libs/icons/heroicons/24/solid/chevron-double-right.svg",
+          "libs/icons/heroicons/24/solid/chevron-double-up.svg",
+          "libs/icons/heroicons/24/solid/chevron-down.svg",
+          "libs/icons/heroicons/24/solid/chevron-left.svg",
+          "libs/icons/heroicons/24/solid/chevron-right.svg",
+          "libs/icons/heroicons/24/solid/chevron-up-down.svg",
+          "libs/icons/heroicons/24/solid/chevron-up.svg",
+          "libs/icons/heroicons/24/solid/circle-stack.svg",
+          "libs/icons/heroicons/24/solid/clipboard-document-check.svg",
+          "libs/icons/heroicons/24/solid/clipboard-document-list.svg",
+          "libs/icons/heroicons/24/solid/clipboard-document.svg",
+          "libs/icons/heroicons/24/solid/clipboard.svg",
+          "libs/icons/heroicons/24/solid/clock.svg",
+          "libs/icons/heroicons/24/solid/cloud-arrow-down.svg",
+          "libs/icons/heroicons/24/solid/cloud-arrow-up.svg",
+          "libs/icons/heroicons/24/solid/cloud.svg",
+          "libs/icons/heroicons/24/solid/code-bracket-square.svg",
+          "libs/icons/heroicons/24/solid/code-bracket.svg",
+          "libs/icons/heroicons/24/solid/cog-6-tooth.svg",
+          "libs/icons/heroicons/24/solid/cog-8-tooth.svg",
+          "libs/icons/heroicons/24/solid/cog.svg",
+          "libs/icons/heroicons/24/solid/command-line.svg",
+          "libs/icons/heroicons/24/solid/computer-desktop.svg",
+          "libs/icons/heroicons/24/solid/cpu-chip.svg",
+          "libs/icons/heroicons/24/solid/credit-card.svg",
+          "libs/icons/heroicons/24/solid/cube-transparent.svg",
+          "libs/icons/heroicons/24/solid/cube.svg",
+          "libs/icons/heroicons/24/solid/currency-bangladeshi.svg",
+          "libs/icons/heroicons/24/solid/currency-dollar.svg",
+          "libs/icons/heroicons/24/solid/currency-euro.svg",
+          "libs/icons/heroicons/24/solid/currency-pound.svg",
+          "libs/icons/heroicons/24/solid/currency-rupee.svg",
+          "libs/icons/heroicons/24/solid/currency-yen.svg",
+          "libs/icons/heroicons/24/solid/cursor-arrow-rays.svg",
+          "libs/icons/heroicons/24/solid/cursor-arrow-ripple.svg",
+          "libs/icons/heroicons/24/solid/device-phone-mobile.svg",
+          "libs/icons/heroicons/24/solid/device-tablet.svg",
+          "libs/icons/heroicons/24/solid/divide.svg",
+          "libs/icons/heroicons/24/solid/document-arrow-down.svg",
+          "libs/icons/heroicons/24/solid/document-arrow-up.svg",
+          "libs/icons/heroicons/24/solid/document-chart-bar.svg",
+          "libs/icons/heroicons/24/solid/document-check.svg",
+          "libs/icons/heroicons/24/solid/document-currency-bangladeshi.svg",
+          "libs/icons/heroicons/24/solid/document-currency-dollar.svg",
+          "libs/icons/heroicons/24/solid/document-currency-euro.svg",
+          "libs/icons/heroicons/24/solid/document-currency-pound.svg",
+          "libs/icons/heroicons/24/solid/document-currency-rupee.svg",
+          "libs/icons/heroicons/24/solid/document-currency-yen.svg",
+          "libs/icons/heroicons/24/solid/document-duplicate.svg",
+          "libs/icons/heroicons/24/solid/document-magnifying-glass.svg",
+          "libs/icons/heroicons/24/solid/document-minus.svg",
+          "libs/icons/heroicons/24/solid/document-plus.svg",
+          "libs/icons/heroicons/24/solid/document-text.svg",
+          "libs/icons/heroicons/24/solid/document.svg",
+          "libs/icons/heroicons/24/solid/ellipsis-horizontal-circle.svg",
+          "libs/icons/heroicons/24/solid/ellipsis-horizontal.svg",
+          "libs/icons/heroicons/24/solid/ellipsis-vertical.svg",
+          "libs/icons/heroicons/24/solid/envelope-open.svg",
+          "libs/icons/heroicons/24/solid/envelope.svg",
+          "libs/icons/heroicons/24/solid/equals.svg",
+          "libs/icons/heroicons/24/solid/exclamation-circle.svg",
+          "libs/icons/heroicons/24/solid/exclamation-triangle.svg",
+          "libs/icons/heroicons/24/solid/eye-dropper.svg",
+          "libs/icons/heroicons/24/solid/eye-slash.svg",
+          "libs/icons/heroicons/24/solid/eye.svg",
+          "libs/icons/heroicons/24/solid/face-frown.svg",
+          "libs/icons/heroicons/24/solid/face-smile.svg",
+          "libs/icons/heroicons/24/solid/film.svg",
+          "libs/icons/heroicons/24/solid/finger-print.svg",
+          "libs/icons/heroicons/24/solid/fire.svg",
+          "libs/icons/heroicons/24/solid/flag.svg",
+          "libs/icons/heroicons/24/solid/folder-arrow-down.svg",
+          "libs/icons/heroicons/24/solid/folder-minus.svg",
+          "libs/icons/heroicons/24/solid/folder-open.svg",
+          "libs/icons/heroicons/24/solid/folder-plus.svg",
+          "libs/icons/heroicons/24/solid/folder.svg",
+          "libs/icons/heroicons/24/solid/forward.svg",
+          "libs/icons/heroicons/24/solid/funnel.svg",
+          "libs/icons/heroicons/24/solid/gif.svg",
+          "libs/icons/heroicons/24/solid/gift-top.svg",
+          "libs/icons/heroicons/24/solid/gift.svg",
+          "libs/icons/heroicons/24/solid/globe-alt.svg",
+          "libs/icons/heroicons/24/solid/globe-americas.svg",
+          "libs/icons/heroicons/24/solid/globe-asia-australia.svg",
+          "libs/icons/heroicons/24/solid/globe-europe-africa.svg",
+          "libs/icons/heroicons/24/solid/h1.svg",
+          "libs/icons/heroicons/24/solid/h2.svg",
+          "libs/icons/heroicons/24/solid/h3.svg",
+          "libs/icons/heroicons/24/solid/hand-raised.svg",
+          "libs/icons/heroicons/24/solid/hand-thumb-down.svg",
+          "libs/icons/heroicons/24/solid/hand-thumb-up.svg",
+          "libs/icons/heroicons/24/solid/hashtag.svg",
+          "libs/icons/heroicons/24/solid/heart.svg",
+          "libs/icons/heroicons/24/solid/home-modern.svg",
+          "libs/icons/heroicons/24/solid/home.svg",
+          "libs/icons/heroicons/24/solid/identification.svg",
+          "libs/icons/heroicons/24/solid/inbox-arrow-down.svg",
+          "libs/icons/heroicons/24/solid/inbox-stack.svg",
+          "libs/icons/heroicons/24/solid/inbox.svg",
+          "libs/icons/heroicons/24/solid/information-circle.svg",
+          "libs/icons/heroicons/24/solid/italic.svg",
+          "libs/icons/heroicons/24/solid/key.svg",
+          "libs/icons/heroicons/24/solid/language.svg",
+          "libs/icons/heroicons/24/solid/lifebuoy.svg",
+          "libs/icons/heroicons/24/solid/light-bulb.svg",
+          "libs/icons/heroicons/24/solid/link-slash.svg",
+          "libs/icons/heroicons/24/solid/link.svg",
+          "libs/icons/heroicons/24/solid/list-bullet.svg",
+          "libs/icons/heroicons/24/solid/lock-closed.svg",
+          "libs/icons/heroicons/24/solid/lock-open.svg",
+          "libs/icons/heroicons/24/solid/magnifying-glass-circle.svg",
+          "libs/icons/heroicons/24/solid/magnifying-glass-minus.svg",
+          "libs/icons/heroicons/24/solid/magnifying-glass-plus.svg",
+          "libs/icons/heroicons/24/solid/magnifying-glass.svg",
+          "libs/icons/heroicons/24/solid/map-pin.svg",
+          "libs/icons/heroicons/24/solid/map.svg",
+          "libs/icons/heroicons/24/solid/megaphone.svg",
+          "libs/icons/heroicons/24/solid/microphone.svg",
+          "libs/icons/heroicons/24/solid/minus-circle.svg",
+          "libs/icons/heroicons/24/solid/minus-small.svg",
+          "libs/icons/heroicons/24/solid/minus.svg",
+          "libs/icons/heroicons/24/solid/moon.svg",
+          "libs/icons/heroicons/24/solid/musical-note.svg",
+          "libs/icons/heroicons/24/solid/newspaper.svg",
+          "libs/icons/heroicons/24/solid/no-symbol.svg",
+          "libs/icons/heroicons/24/solid/numbered-list.svg",
+          "libs/icons/heroicons/24/solid/paint-brush.svg",
+          "libs/icons/heroicons/24/solid/paper-airplane.svg",
+          "libs/icons/heroicons/24/solid/paper-clip.svg",
+          "libs/icons/heroicons/24/solid/pause-circle.svg",
+          "libs/icons/heroicons/24/solid/pause.svg",
+          "libs/icons/heroicons/24/solid/pencil-square.svg",
+          "libs/icons/heroicons/24/solid/pencil.svg",
+          "libs/icons/heroicons/24/solid/percent-badge.svg",
+          "libs/icons/heroicons/24/solid/phone-arrow-down-left.svg",
+          "libs/icons/heroicons/24/solid/phone-arrow-up-right.svg",
+          "libs/icons/heroicons/24/solid/phone-x-mark.svg",
+          "libs/icons/heroicons/24/solid/phone.svg",
+          "libs/icons/heroicons/24/solid/photo.svg",
+          "libs/icons/heroicons/24/solid/play-circle.svg",
+          "libs/icons/heroicons/24/solid/play-pause.svg",
+          "libs/icons/heroicons/24/solid/play.svg",
+          "libs/icons/heroicons/24/solid/plus-circle.svg",
+          "libs/icons/heroicons/24/solid/plus-small.svg",
+          "libs/icons/heroicons/24/solid/plus.svg",
+          "libs/icons/heroicons/24/solid/power.svg",
+          "libs/icons/heroicons/24/solid/presentation-chart-bar.svg",
+          "libs/icons/heroicons/24/solid/presentation-chart-line.svg",
+          "libs/icons/heroicons/24/solid/printer.svg",
+          "libs/icons/heroicons/24/solid/puzzle-piece.svg",
+          "libs/icons/heroicons/24/solid/qr-code.svg",
+          "libs/icons/heroicons/24/solid/question-mark-circle.svg",
+          "libs/icons/heroicons/24/solid/queue-list.svg",
+          "libs/icons/heroicons/24/solid/radio.svg",
+          "libs/icons/heroicons/24/solid/receipt-percent.svg",
+          "libs/icons/heroicons/24/solid/receipt-refund.svg",
+          "libs/icons/heroicons/24/solid/rectangle-group.svg",
+          "libs/icons/heroicons/24/solid/rectangle-stack.svg",
+          "libs/icons/heroicons/24/solid/rocket-launch.svg",
+          "libs/icons/heroicons/24/solid/rss.svg",
+          "libs/icons/heroicons/24/solid/scale.svg",
+          "libs/icons/heroicons/24/solid/scissors.svg",
+          "libs/icons/heroicons/24/solid/server-stack.svg",
+          "libs/icons/heroicons/24/solid/server.svg",
+          "libs/icons/heroicons/24/solid/share.svg",
+          "libs/icons/heroicons/24/solid/shield-check.svg",
+          "libs/icons/heroicons/24/solid/shield-exclamation.svg",
+          "libs/icons/heroicons/24/solid/shopping-bag.svg",
+          "libs/icons/heroicons/24/solid/shopping-cart.svg",
+          "libs/icons/heroicons/24/solid/signal-slash.svg",
+          "libs/icons/heroicons/24/solid/signal.svg",
+          "libs/icons/heroicons/24/solid/slash.svg",
+          "libs/icons/heroicons/24/solid/sparkles.svg",
+          "libs/icons/heroicons/24/solid/speaker-wave.svg",
+          "libs/icons/heroicons/24/solid/speaker-x-mark.svg",
+          "libs/icons/heroicons/24/solid/square-2-stack.svg",
+          "libs/icons/heroicons/24/solid/square-3-stack-3d.svg",
+          "libs/icons/heroicons/24/solid/squares-2x2.svg",
+          "libs/icons/heroicons/24/solid/squares-plus.svg",
+          "libs/icons/heroicons/24/solid/star.svg",
+          "libs/icons/heroicons/24/solid/stop-circle.svg",
+          "libs/icons/heroicons/24/solid/stop.svg",
+          "libs/icons/heroicons/24/solid/strikethrough.svg",
+          "libs/icons/heroicons/24/solid/sun.svg",
+          "libs/icons/heroicons/24/solid/swatch.svg",
+          "libs/icons/heroicons/24/solid/table-cells.svg",
+          "libs/icons/heroicons/24/solid/tag.svg",
+          "libs/icons/heroicons/24/solid/ticket.svg",
+          "libs/icons/heroicons/24/solid/trash.svg",
+          "libs/icons/heroicons/24/solid/trophy.svg",
+          "libs/icons/heroicons/24/solid/truck.svg",
+          "libs/icons/heroicons/24/solid/tv.svg",
+          "libs/icons/heroicons/24/solid/underline.svg",
+          "libs/icons/heroicons/24/solid/user-circle.svg",
+          "libs/icons/heroicons/24/solid/user-group.svg",
+          "libs/icons/heroicons/24/solid/user-minus.svg",
+          "libs/icons/heroicons/24/solid/user-plus.svg",
+          "libs/icons/heroicons/24/solid/user.svg",
+          "libs/icons/heroicons/24/solid/users.svg",
+          "libs/icons/heroicons/24/solid/variable.svg",
+          "libs/icons/heroicons/24/solid/video-camera-slash.svg",
+          "libs/icons/heroicons/24/solid/video-camera.svg",
+          "libs/icons/heroicons/24/solid/view-columns.svg",
+          "libs/icons/heroicons/24/solid/viewfinder-circle.svg",
+          "libs/icons/heroicons/24/solid/wallet.svg",
+          "libs/icons/heroicons/24/solid/wifi.svg",
+          "libs/icons/heroicons/24/solid/window.svg",
+          "libs/icons/heroicons/24/solid/wrench-screwdriver.svg",
+          "libs/icons/heroicons/24/solid/wrench.svg",
+          "libs/icons/heroicons/24/solid/x-circle.svg",
+          "libs/icons/heroicons/24/solid/x-mark.svg",
+          "libs/icons/heroicons/LICENSE",
+          "libs/icons/heroicons/icons.json"
+        ]
+      },
+      {
         "name": "lucide",
         "desc": "SVG 图标（静态页面默认推荐）",
-        "version": "1.55.0",
+        "version": "1.96.0",
         "file": "lucide.md",
         "tier": "default",
         "status": "available",
@@ -1578,7 +2500,7 @@
         "dependencies": [],
         "license": "ISC",
         "file_count": 3,
-        "size_kb": 1097.7,
+        "size_kb": 1299.0,
         "files": [
           "libs/icons/lucide/LICENSE",
           "libs/icons/lucide/lucide.js",
@@ -1592,7 +2514,13 @@
         "file": "material-design-icons.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/icons/material-design-icons/material-icons.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
@@ -1602,6 +2530,32 @@
         "files": [
           "libs/icons/material-design-icons/font/MaterialIcons-Regular.ttf",
           "libs/icons/material-design-icons/material-icons.css"
+        ]
+      },
+      {
+        "name": "material-symbols",
+        "desc": "可变字重连字图标，使用 material-symbols-outlined 类。",
+        "version": "0.51.0",
+        "file": "material-symbols.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/icons/material-symbols/outlined.css",
+            "load": "head"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": null,
+        "dependencies": [],
+        "license": "Apache-2.0",
+        "file_count": 3,
+        "size_kb": 3949.9,
+        "files": [
+          "libs/icons/material-symbols/LICENSE",
+          "libs/icons/material-symbols/material-symbols-outlined.woff2",
+          "libs/icons/material-symbols/outlined.css"
         ]
       },
       {
@@ -1692,17 +2646,23 @@
       {
         "name": "remixicon",
         "desc": "图标库 2800+。用法: <i class=\"ri-check-line\"></i>",
-        "version": "4.6.0",
+        "version": "4.9.1",
         "file": "remixicon.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/icons/remixicon/remixicon.min.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
-        "license": null,
+        "license": "Remix Icon License v1.0",
         "file_count": 7,
-        "size_kb": 4331.8,
+        "size_kb": 4727.2,
         "files": [
           "libs/icons/remixicon/License",
           "libs/icons/remixicon/remixicon.eot",
@@ -1716,46 +2676,354 @@
       {
         "name": "tabler-icons",
         "desc": "图标库 5000+。用法: <i class=\"ti ti-check\"></i>",
-        "version": "3.35.0",
+        "version": "3.63.0",
         "file": "tabler-icons.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/icons/tabler-icons/tabler-icons.min.css",
+            "load": "head"
+          }
+        ],
         "optional_entrypoints": [],
         "global": null,
         "dependencies": [],
         "license": null,
-        "file_count": 37,
-        "size_kb": 27480.6,
+        "file_count": 339,
+        "size_kb": 30200.4,
         "files": [
+          "libs/icons/tabler-icons/LICENSE",
           "libs/icons/tabler-icons/fonts/tabler-icons-200-filled.ttf",
           "libs/icons/tabler-icons/fonts/tabler-icons-200-filled.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons-200-filled.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.animals.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.arrows-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.arrows-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.badges.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.brand-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.brand-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.buildings.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.charts.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.communication.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.computers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.currencies.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.database.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.design-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.design-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.development.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.devices-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.devices-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.document.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.e-commerce.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.electrical.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.extensions.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.food.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.games.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.gender.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.gestures.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.health.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.laundry.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.letters.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.logic.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.map-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.map-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.math.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.media.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.mood.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.nature.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.numbers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.photography.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.shapes.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.sport.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.symbols.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.system-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.system-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.system-3.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.text.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.ttf",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.vehicles.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.version-control.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.weather.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200-outline.zodiac.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.animals.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.arrows-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.arrows-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.badges.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.brand-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.brand-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.buildings.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.charts.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.communication.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.computers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.currencies.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.database.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.design-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.design-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.development.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.devices-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.devices-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.document.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.e-commerce.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.electrical.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.extensions.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.filled-core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.filled-rest.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.food.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.games.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.gender.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.gestures.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.health.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.laundry.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.letters.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.logic.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.map-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.map-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.math.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.media.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.mood.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.nature.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.numbers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.photography.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.shapes.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.sport.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.symbols.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.system-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.system-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.system-3.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.text.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-200.ttf",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.vehicles.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.version-control.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.weather.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-200.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons-200.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-200.zodiac.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-300-filled.ttf",
           "libs/icons/tabler-icons/fonts/tabler-icons-300-filled.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons-300-filled.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.animals.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.arrows-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.arrows-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.badges.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.brand-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.brand-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.buildings.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.charts.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.communication.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.computers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.currencies.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.database.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.design-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.design-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.development.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.devices-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.devices-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.document.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.e-commerce.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.electrical.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.extensions.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.food.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.games.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.gender.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.gestures.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.health.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.laundry.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.letters.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.logic.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.map-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.map-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.math.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.media.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.mood.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.nature.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.numbers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.photography.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.shapes.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.sport.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.symbols.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.system-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.system-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.system-3.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.text.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.ttf",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.vehicles.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.version-control.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.weather.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300-outline.zodiac.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.animals.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.arrows-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.arrows-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.badges.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.brand-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.brand-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.buildings.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.charts.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.communication.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.computers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.currencies.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.database.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.design-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.design-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.development.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.devices-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.devices-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.document.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.e-commerce.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.electrical.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.extensions.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.filled-core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.filled-rest.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.food.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.games.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.gender.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.gestures.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.health.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.laundry.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.letters.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.logic.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.map-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.map-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.math.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.media.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.mood.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.nature.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.numbers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.photography.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.shapes.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.sport.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.symbols.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.system-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.system-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.system-3.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.text.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-300.ttf",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.vehicles.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.version-control.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.weather.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-300.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons-300.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-300.zodiac.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-filled.core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-filled.rest.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-filled.ttf",
           "libs/icons/tabler-icons/fonts/tabler-icons-filled.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons-filled.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.animals.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.arrows-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.arrows-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.badges.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.brand-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.brand-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.buildings.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.charts.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.communication.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.computers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.currencies.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.database.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.design-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.design-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.development.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.devices-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.devices-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.document.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.e-commerce.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.electrical.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.extensions.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.food.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.games.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.gender.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.gestures.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.health.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.laundry.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.letters.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.logic.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.map-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.map-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.math.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.media.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.mood.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.nature.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.numbers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.photography.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.shapes.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.sport.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.symbols.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.system-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.system-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.system-3.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.text.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-outline.ttf",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.vehicles.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.version-control.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.weather.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons-outline.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons-outline.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons-outline.zodiac.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.animals.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.arrows-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.arrows-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.badges.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.brand-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.brand-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.buildings.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.charts.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.communication.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.computers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.currencies.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.database.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.design-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.design-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.development.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.devices-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.devices-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.document.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.e-commerce.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.electrical.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.extensions.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.filled-core.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.filled-rest.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.food.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.games.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.gender.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.gestures.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.health.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.laundry.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.letters.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.logic.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.map-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.map-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.math.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.media.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.mood.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.nature.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.numbers.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.photography.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.shapes.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.sport.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.symbols.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.system-1.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.system-2.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.system-3.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.text.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons.ttf",
+          "libs/icons/tabler-icons/fonts/tabler-icons.vehicles.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.version-control.woff2",
+          "libs/icons/tabler-icons/fonts/tabler-icons.weather.woff2",
           "libs/icons/tabler-icons/fonts/tabler-icons.woff",
           "libs/icons/tabler-icons/fonts/tabler-icons.woff2",
-          "libs/icons/tabler-icons/LICENSE",
+          "libs/icons/tabler-icons/fonts/tabler-icons.zodiac.woff2",
           "libs/icons/tabler-icons/tabler-icons-200-filled.min.css",
           "libs/icons/tabler-icons/tabler-icons-200-outline.min.css",
           "libs/icons/tabler-icons/tabler-icons-200.min.css",
@@ -1772,7 +3040,7 @@
       {
         "name": "alpinejs",
         "desc": "适合静态页面的轻量交互层（script 必须使用 defer）",
-        "version": "3.17.4",
+        "version": "3.17.6",
         "file": "alpinejs.md",
         "tier": "default",
         "status": "available",
@@ -1788,11 +3056,11 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 3,
-        "size_kb": 189.4,
+        "size_kb": 189.6,
         "files": [
+          "libs/js-core/alpinejs/LICENSE.md",
           "libs/js-core/alpinejs/cdn.js",
-          "libs/js-core/alpinejs/cdn.min.js",
-          "libs/js-core/alpinejs/LICENSE.md"
+          "libs/js-core/alpinejs/cdn.min.js"
         ]
       },
       {
@@ -1801,7 +3069,7 @@
         "version": "4.2.0",
         "file": "crypto-js.md",
         "tier": "specialized",
-        "status": "available",
+        "status": "legacy",
         "entrypoints": [],
         "optional_entrypoints": [],
         "global": null,
@@ -1810,6 +3078,7 @@
         "file_count": 51,
         "size_kb": 132.0,
         "files": [
+          "libs/js-core/crypto-js/LICENSE",
           "libs/js-core/crypto-js/aes.min.js",
           "libs/js-core/crypto-js/blowfish.min.js",
           "libs/js-core/crypto-js/cipher-core.min.js",
@@ -1835,7 +3104,6 @@
           "libs/js-core/crypto-js/hmac.min.js",
           "libs/js-core/crypto-js/index.min.js",
           "libs/js-core/crypto-js/lib-typedarrays.min.js",
-          "libs/js-core/crypto-js/LICENSE",
           "libs/js-core/crypto-js/md5.min.js",
           "libs/js-core/crypto-js/mode-cfb.min.js",
           "libs/js-core/crypto-js/mode-ctr-gladman.min.js",
@@ -1884,8 +3152,8 @@
         "file_count": 26,
         "size_kb": 42.4,
         "files": [
-          "libs/js-core/dayjs/dayjs.min.js",
           "libs/js-core/dayjs/LICENSE",
+          "libs/js-core/dayjs/dayjs.min.js",
           "libs/js-core/dayjs/locale/en.js",
           "libs/js-core/dayjs/locale/en.min.js",
           "libs/js-core/dayjs/locale/zh-cn.js",
@@ -1915,7 +3183,7 @@
       {
         "name": "dompurify",
         "desc": "HTML 净化",
-        "version": "3.4.16",
+        "version": "3.5.2",
         "file": "dompurify.md",
         "tier": "common",
         "status": "available",
@@ -1929,9 +3197,9 @@
         "optional_entrypoints": [],
         "global": "DOMPurify",
         "dependencies": [],
-        "license": "Apache-2.0 OR MPL-2.0",
+        "license": "(MPL-2.0 OR Apache-2.0)",
         "file_count": 3,
-        "size_kb": 55.6,
+        "size_kb": 59.9,
         "files": [
           "libs/js-core/dompurify/LICENSE",
           "libs/js-core/dompurify/LICENSE-MPL",
@@ -1941,21 +3209,27 @@
       {
         "name": "jquery",
         "desc": "DOM 操作",
-        "version": "3.7.1",
+        "version": "3.8.0",
         "file": "jquery.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/js-core/jquery/jquery.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "jQuery",
         "dependencies": [],
-        "license": null,
+        "license": "MIT",
         "file_count": 3,
-        "size_kb": 155.2,
+        "size_kb": 156.3,
         "files": [
+          "libs/js-core/jquery/LICENSE.txt",
           "libs/js-core/jquery/jquery.min.js",
-          "libs/js-core/jquery/jquery.slim.min.js",
-          "libs/js-core/jquery/LICENSE.txt"
+          "libs/js-core/jquery/jquery.slim.min.js"
         ]
       },
       {
@@ -1991,6 +3265,7 @@
         "file_count": 72,
         "size_kb": 1714.8,
         "files": [
+          "libs/js-core/katex/LICENSE",
           "libs/js-core/katex/contrib/auto-render.min.js",
           "libs/js-core/katex/contrib/copy-tex.min.js",
           "libs/js-core/katex/contrib/mathtex-script-type.min.js",
@@ -2061,14 +3336,13 @@
           "libs/js-core/katex/fonts/KaTeX_Typewriter-Regular.woff",
           "libs/js-core/katex/fonts/KaTeX_Typewriter-Regular.woff2",
           "libs/js-core/katex/katex.min.css",
-          "libs/js-core/katex/katex.min.js",
-          "libs/js-core/katex/LICENSE"
+          "libs/js-core/katex/katex.min.js"
         ]
       },
       {
         "name": "lodash.js",
         "desc": "工具函数库",
-        "version": "4.17.21",
+        "version": "4.18.1",
         "file": "lodash.js.md",
         "tier": "common",
         "status": "available",
@@ -2084,7 +3358,7 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 4,
-        "size_kb": 616.9,
+        "size_kb": 619.6,
         "files": [
           "libs/js-core/lodash.js/LICENSE",
           "libs/js-core/lodash.js/lodash.core.min.js",
@@ -2120,7 +3394,7 @@
       {
         "name": "marked",
         "desc": "Markdown 渲染",
-        "version": "16.3.0",
+        "version": "16.4.2",
         "file": "marked.md",
         "tier": "common",
         "status": "available",
@@ -2138,17 +3412,17 @@
         ],
         "license": "MIT",
         "file_count": 3,
-        "size_kb": 79.0,
+        "size_kb": 81.4,
         "files": [
+          "libs/js-core/marked/LICENSE.md",
           "libs/js-core/marked/lib/marked.esm.min.js",
-          "libs/js-core/marked/lib/marked.umd.min.js",
-          "libs/js-core/marked/LICENSE.md"
+          "libs/js-core/marked/lib/marked.umd.min.js"
         ]
       },
       {
         "name": "vue",
         "desc": "静态页面按需使用 Vue 全局生产构建",
-        "version": "3.5.43",
+        "version": "3.5.48",
         "file": "vue.md",
         "tier": "conditional",
         "status": "available",
@@ -2162,9 +3436,9 @@
         "optional_entrypoints": [],
         "global": "Vue",
         "dependencies": [],
-        "license": null,
+        "license": "MIT",
         "file_count": 9,
-        "size_kb": 2933.9,
+        "size_kb": 2323.9,
         "files": [
           "libs/js-core/vue/LICENSE",
           "libs/js-core/vue/vue.esm-browser.js",
@@ -2180,6 +3454,62 @@
     ],
     "布局": [
       {
+        "name": "Sortable",
+        "desc": "拖拽排序",
+        "version": "1.15.7",
+        "file": "Sortable.md",
+        "tier": "common",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/layout/Sortable/Sortable.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "Sortable",
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 2,
+        "size_kb": 45.5,
+        "files": [
+          "libs/layout/Sortable/LICENSE",
+          "libs/layout/Sortable/Sortable.min.js"
+        ]
+      },
+      {
+        "name": "Swiper",
+        "desc": "触摸轮播与滑动页面",
+        "version": "11.2.10",
+        "file": "Swiper.md",
+        "tier": "conditional",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/layout/Swiper/swiper-bundle.min.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/layout/Swiper/swiper-bundle.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "Swiper",
+        "dependencies": [],
+        "license": null,
+        "file_count": 3,
+        "size_kb": 170.1,
+        "files": [
+          "libs/layout/Swiper/LICENSE",
+          "libs/layout/Swiper/swiper-bundle.min.css",
+          "libs/layout/Swiper/swiper-bundle.min.js"
+        ]
+      },
+      {
         "name": "fullPage.js",
         "desc": "全屏滚动",
         "version": "4.0.37",
@@ -2194,28 +3524,40 @@
         "file_count": 5,
         "size_kb": 164.9,
         "files": [
+          "libs/layout/fullPage.js/LICENSE",
           "libs/layout/fullPage.js/fullpage.extensions.min.js",
           "libs/layout/fullPage.js/fullpage.min.css",
           "libs/layout/fullPage.js/fullpage.min.js",
-          "libs/layout/fullPage.js/LICENSE",
           "libs/layout/fullPage.js/vendors/easings.min.js"
         ]
       },
       {
         "name": "gridstack.js",
         "desc": "网格拖拽",
-        "version": "12.3.3",
+        "version": "12.6.0",
         "file": "gridstack.js.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/layout/gridstack.js/gridstack.min.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/layout/gridstack.js/gridstack-all.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "GridStack",
         "dependencies": [],
-        "license": null,
-        "file_count": 16,
-        "size_kb": 168.3,
+        "license": "MIT",
+        "file_count": 17,
+        "size_kb": 172.3,
         "files": [
+          "libs/layout/gridstack.js/LICENSE",
           "libs/layout/gridstack.js/dd-base-impl.min.js",
           "libs/layout/gridstack.js/dd-draggable.min.js",
           "libs/layout/gridstack.js/dd-droppable.min.js",
@@ -2225,11 +3567,11 @@
           "libs/layout/gridstack.js/dd-resizable-handle.min.js",
           "libs/layout/gridstack.js/dd-resizable.min.js",
           "libs/layout/gridstack.js/dd-touch.min.js",
+          "libs/layout/gridstack.js/gridstack-all.js.LICENSE.txt",
           "libs/layout/gridstack.js/gridstack-all.min.js",
           "libs/layout/gridstack.js/gridstack-engine.min.js",
           "libs/layout/gridstack.js/gridstack.min.css",
           "libs/layout/gridstack.js/gridstack.min.js",
-          "libs/layout/gridstack.js/LICENSE",
           "libs/layout/gridstack.js/types.min.js",
           "libs/layout/gridstack.js/utils.min.js"
         ]
@@ -2255,8 +3597,8 @@
         "file_count": 2,
         "size_kb": 179.9,
         "files": [
-          "libs/layout/impress.js/impress.js",
-          "libs/layout/impress.js/LICENSE"
+          "libs/layout/impress.js/LICENSE",
+          "libs/layout/impress.js/impress.js"
         ]
       },
       {
@@ -2266,9 +3608,15 @@
         "file": "masonry.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/layout/masonry/masonry.pkgd.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "Masonry",
         "dependencies": [],
         "license": null,
         "file_count": 1,
@@ -2442,62 +3790,6 @@
           "libs/layout/simplebar/simplebar.min.css",
           "libs/layout/simplebar/simplebar.min.js"
         ]
-      },
-      {
-        "name": "Sortable",
-        "desc": "拖拽排序",
-        "version": "1.15.7",
-        "file": "Sortable.md",
-        "tier": "common",
-        "status": "available",
-        "entrypoints": [
-          {
-            "kind": "js",
-            "path": "libs/layout/Sortable/Sortable.min.js",
-            "load": "body-end"
-          }
-        ],
-        "optional_entrypoints": [],
-        "global": "Sortable",
-        "dependencies": [],
-        "license": "MIT",
-        "file_count": 2,
-        "size_kb": 45.5,
-        "files": [
-          "libs/layout/Sortable/LICENSE",
-          "libs/layout/Sortable/Sortable.min.js"
-        ]
-      },
-      {
-        "name": "Swiper",
-        "desc": "触摸轮播与滑动页面",
-        "version": "11.2.10",
-        "file": "Swiper.md",
-        "tier": "conditional",
-        "status": "available",
-        "entrypoints": [
-          {
-            "kind": "css",
-            "path": "libs/layout/Swiper/swiper-bundle.min.css",
-            "load": "head"
-          },
-          {
-            "kind": "js",
-            "path": "libs/layout/Swiper/swiper-bundle.min.js",
-            "load": "body-end"
-          }
-        ],
-        "optional_entrypoints": [],
-        "global": "Swiper",
-        "dependencies": [],
-        "license": null,
-        "file_count": 3,
-        "size_kb": 170.1,
-        "files": [
-          "libs/layout/Swiper/LICENSE",
-          "libs/layout/Swiper/swiper-bundle.min.css",
-          "libs/layout/Swiper/swiper-bundle.min.js"
-        ]
       }
     ],
     "表格": [
@@ -2540,6 +3832,7 @@
         "file_count": 30,
         "size_kb": 697.6,
         "files": [
+          "libs/tables/datatables/License.txt",
           "libs/tables/datatables/css/dataTables.bootstrap.min.css",
           "libs/tables/datatables/css/dataTables.bootstrap4.min.css",
           "libs/tables/datatables/css/dataTables.bootstrap5.css",
@@ -2568,8 +3861,7 @@
           "libs/tables/datatables/js/dataTables.min.js",
           "libs/tables/datatables/js/dataTables.semanticui.min.js",
           "libs/tables/datatables/js/dataTables.uikit.min.js",
-          "libs/tables/datatables/js/jquery.dataTables.min.js",
-          "libs/tables/datatables/License.txt"
+          "libs/tables/datatables/js/jquery.dataTables.min.js"
         ]
       },
       {
@@ -2587,17 +3879,17 @@
         "file_count": 5,
         "size_kb": 2973.1,
         "files": [
+          "libs/tables/handsontable/LICENSE.txt",
           "libs/tables/handsontable/handsontable.full.min.css",
           "libs/tables/handsontable/handsontable.full.min.js",
           "libs/tables/handsontable/handsontable.min.css",
-          "libs/tables/handsontable/handsontable.min.js",
-          "libs/tables/handsontable/LICENSE.txt"
+          "libs/tables/handsontable/handsontable.min.js"
         ]
       },
       {
         "name": "tabulator-tables",
         "desc": "独立表格库",
-        "version": "6.6.1",
+        "version": "6.7.1",
         "file": "tabulator-tables.md",
         "tier": "default",
         "status": "available",
@@ -2620,8 +3912,9 @@
         ],
         "license": "MIT",
         "file_count": 16,
-        "size_kb": 1295.9,
+        "size_kb": 1297.9,
         "files": [
+          "libs/tables/tabulator-tables/LICENSE",
           "libs/tables/tabulator-tables/css/tabulator.min.css",
           "libs/tables/tabulator-tables/css/tabulator_bootstrap3.min.css",
           "libs/tables/tabulator-tables/css/tabulator_bootstrap4.min.css",
@@ -2636,8 +3929,7 @@
           "libs/tables/tabulator-tables/css/tabulator_site_dark.min.css",
           "libs/tables/tabulator-tables/js/jquery_wrapper.min.js",
           "libs/tables/tabulator-tables/js/tabulator.min.js",
-          "libs/tables/tabulator-tables/js/tabulator_esm.min.js",
-          "libs/tables/tabulator-tables/LICENSE"
+          "libs/tables/tabulator-tables/js/tabulator_esm.min.js"
         ]
       }
     ],
@@ -2668,19 +3960,19 @@
         "file_count": 7,
         "size_kb": 279.4,
         "files": [
+          "libs/ui-components/choices.js/LICENSE",
           "libs/ui-components/choices.js/base.min.css",
           "libs/ui-components/choices.js/choices.min.css",
           "libs/ui-components/choices.js/choices.min.js",
           "libs/ui-components/choices.js/choices.search-basic.min.js",
           "libs/ui-components/choices.js/choices.search-kmp.min.js",
-          "libs/ui-components/choices.js/choices.search-prefix.min.js",
-          "libs/ui-components/choices.js/LICENSE"
+          "libs/ui-components/choices.js/choices.search-prefix.min.js"
         ]
       },
       {
         "name": "cropperjs",
         "desc": "图片裁剪（v2 API）",
-        "version": "2.0.0",
+        "version": "2.3.1",
         "file": "cropperjs.md",
         "tier": "specialized",
         "status": "available",
@@ -2696,19 +3988,19 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 5,
-        "size_kb": 86.5,
+        "size_kb": 107.2,
         "files": [
+          "libs/ui-components/cropperjs/LICENSE",
           "libs/ui-components/cropperjs/cropper.esm.min.js",
           "libs/ui-components/cropperjs/cropper.esm.raw.min.js",
           "libs/ui-components/cropperjs/cropper.min.js",
-          "libs/ui-components/cropperjs/cropper.raw.min.js",
-          "libs/ui-components/cropperjs/LICENSE"
+          "libs/ui-components/cropperjs/cropper.raw.min.js"
         ]
       },
       {
         "name": "driver.js",
         "desc": "新手引导/高亮",
-        "version": "1.9.0",
+        "version": "1.14.0",
         "file": "driver.js.md",
         "tier": "specialized",
         "status": "available",
@@ -2729,12 +4021,56 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 4,
-        "size_kb": 32.6,
+        "size_kb": 61.8,
         "files": [
+          "libs/ui-components/driver.js/LICENSE",
           "libs/ui-components/driver.js/driver.css",
           "libs/ui-components/driver.js/driver.js.iife.js",
-          "libs/ui-components/driver.js/driver.min.css",
-          "libs/ui-components/driver.js/LICENSE"
+          "libs/ui-components/driver.js/driver.min.css"
+        ]
+      },
+      {
+        "name": "element-plus",
+        "desc": "Vue 3 中文表单、日期和弹窗。注册时传入 locale: ElementPlusLocaleZhCn。",
+        "version": "2.14.10",
+        "file": "element-plus.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/js-core/vue/vue.global.prod.js",
+            "load": "body-end"
+          },
+          {
+            "kind": "css",
+            "path": "libs/ui-components/element-plus/index.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/element-plus/index.full.min.js",
+            "load": "body-end"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/element-plus/locale/zh-cn.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "ElementPlus",
+        "dependencies": [
+          "vue"
+        ],
+        "license": "MIT",
+        "file_count": 4,
+        "size_kb": 1408.3,
+        "files": [
+          "libs/ui-components/element-plus/LICENSE",
+          "libs/ui-components/element-plus/index.css",
+          "libs/ui-components/element-plus/index.full.min.js",
+          "libs/ui-components/element-plus/locale/zh-cn.min.js"
         ]
       },
       {
@@ -2770,6 +4106,7 @@
         "file_count": 168,
         "size_kb": 345.6,
         "files": [
+          "libs/ui-components/flatpickr/LICENSE.md",
           "libs/ui-components/flatpickr/esm/l10n/ar-dz.min.js",
           "libs/ui-components/flatpickr/esm/l10n/ar.min.js",
           "libs/ui-components/flatpickr/esm/l10n/at.min.js",
@@ -2920,7 +4257,6 @@
           "libs/ui-components/flatpickr/l10n/vn.min.js",
           "libs/ui-components/flatpickr/l10n/zh-tw.min.js",
           "libs/ui-components/flatpickr/l10n/zh.min.js",
-          "libs/ui-components/flatpickr/LICENSE.md",
           "libs/ui-components/flatpickr/plugins/confirmDate/confirmDate.min.css",
           "libs/ui-components/flatpickr/plugins/confirmDate/confirmDate.min.js",
           "libs/ui-components/flatpickr/plugins/labelPlugin/labelPlugin.min.js",
@@ -2938,6 +4274,88 @@
           "libs/ui-components/flatpickr/themes/material_green.min.css",
           "libs/ui-components/flatpickr/themes/material_orange.min.css",
           "libs/ui-components/flatpickr/themes/material_red.min.css"
+        ]
+      },
+      {
+        "name": "floating-ui-core",
+        "desc": "浮层定位计算核心",
+        "version": "1.8.1",
+        "file": "floating-ui-core.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/ui-components/floating-ui-core/floating-ui.core.umd.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "FloatingUICore",
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 2,
+        "size_kb": 12.4,
+        "files": [
+          "libs/ui-components/floating-ui-core/LICENSE",
+          "libs/ui-components/floating-ui-core/floating-ui.core.umd.min.js"
+        ]
+      },
+      {
+        "name": "floating-ui-dom",
+        "desc": "DOM 浮层定位和边缘避让",
+        "version": "1.8.1",
+        "file": "floating-ui-dom.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/ui-components/floating-ui-core/floating-ui.core.umd.min.js",
+            "load": "body-end"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/floating-ui-dom/floating-ui.dom.umd.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "FloatingUIDOM",
+        "dependencies": [
+          "floating-ui-core"
+        ],
+        "license": "MIT",
+        "file_count": 2,
+        "size_kb": 11.2,
+        "files": [
+          "libs/ui-components/floating-ui-dom/LICENSE",
+          "libs/ui-components/floating-ui-dom/floating-ui.dom.umd.min.js"
+        ]
+      },
+      {
+        "name": "interactjs",
+        "desc": "拖拽、尺寸调整与吸附",
+        "version": "1.10.29",
+        "file": "interactjs.md",
+        "tier": "specialized",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/ui-components/interactjs/interact.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "interact",
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 2,
+        "size_kb": 98.1,
+        "files": [
+          "libs/ui-components/interactjs/LICENSE",
+          "libs/ui-components/interactjs/interact.min.js"
         ]
       },
       {
@@ -2968,16 +4386,34 @@
         "file": "jstree.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/js-core/jquery/jquery.min.js",
+            "load": "body-end"
+          },
+          {
+            "kind": "css",
+            "path": "libs/ui-components/jstree/themes/default/style.min.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/jstree/jstree.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
-        "dependencies": [],
+        "global": "jQuery.fn.jstree",
+        "dependencies": [
+          "jquery"
+        ],
         "license": null,
         "file_count": 10,
         "size_kb": 212.1,
         "files": [
-          "libs/ui-components/jstree/jstree.min.js",
           "libs/ui-components/jstree/LICENSE-MIT",
+          "libs/ui-components/jstree/jstree.min.js",
           "libs/ui-components/jstree/themes/default/32px.png",
           "libs/ui-components/jstree/themes/default/40px.png",
           "libs/ui-components/jstree/themes/default/style.min.css",
@@ -3018,9 +4454,20 @@
         "file": "noUiSlider.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/ui-components/noUiSlider/nouislider.min.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/noUiSlider/nouislider.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "noUiSlider",
         "dependencies": [],
         "license": null,
         "file_count": 3,
@@ -3038,9 +4485,20 @@
         "file": "nprogress.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "css",
+            "path": "libs/ui-components/nprogress/nprogress.min.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/nprogress/nprogress.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "NProgress",
         "dependencies": [],
         "license": null,
         "file_count": 3,
@@ -3054,18 +4512,42 @@
       {
         "name": "select2",
         "desc": "增强下拉框（依赖 jQuery）",
-        "version": "4.0.13",
+        "version": "4.2.0",
         "file": "select2.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/js-core/jquery/jquery.min.js",
+            "load": "body-end"
+          },
+          {
+            "kind": "css",
+            "path": "libs/ui-components/select2/css/select2.min.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/select2/js/select2.min.js",
+            "load": "body-end"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/select2/js/i18n/zh-CN.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
-        "dependencies": [],
-        "license": null,
+        "global": "jQuery.fn.select2",
+        "dependencies": [
+          "jquery"
+        ],
+        "license": "MIT",
         "file_count": 63,
-        "size_kb": 212.0,
+        "size_kb": 237.4,
         "files": [
+          "libs/ui-components/select2/LICENSE.md",
           "libs/ui-components/select2/css/select2.min.css",
           "libs/ui-components/select2/js/i18n/af.min.js",
           "libs/ui-components/select2/js/i18n/ar.min.js",
@@ -3127,14 +4609,13 @@
           "libs/ui-components/select2/js/i18n/zh-CN.min.js",
           "libs/ui-components/select2/js/i18n/zh-TW.min.js",
           "libs/ui-components/select2/js/select2.full.min.js",
-          "libs/ui-components/select2/js/select2.min.js",
-          "libs/ui-components/select2/LICENSE.md"
+          "libs/ui-components/select2/js/select2.min.js"
         ]
       },
       {
         "name": "sweetalert2",
         "desc": "弹窗对话框",
-        "version": "11.23.0",
+        "version": "11.26.43",
         "file": "sweetalert2.md",
         "tier": "common",
         "status": "available",
@@ -3155,7 +4636,7 @@
         "dependencies": [],
         "license": "MIT",
         "file_count": 6,
-        "size_kb": 276.6,
+        "size_kb": 289.5,
         "files": [
           "libs/ui-components/sweetalert2/LICENSE",
           "libs/ui-components/sweetalert2/sweetalert2.all.min.js",
@@ -3172,10 +4653,28 @@
         "file": "toastr.js.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/js-core/jquery/jquery.min.js",
+            "load": "body-end"
+          },
+          {
+            "kind": "css",
+            "path": "libs/ui-components/toastr.js/toastr.min.css",
+            "load": "head"
+          },
+          {
+            "kind": "js",
+            "path": "libs/ui-components/toastr.js/toastr.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
-        "dependencies": [],
+        "global": "toastr",
+        "dependencies": [
+          "jquery"
+        ],
         "license": null,
         "file_count": 2,
         "size_kb": 11.4,
@@ -3191,9 +4690,15 @@
         "file": "typed.js.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/ui-components/typed.js/typed.umd.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "Typed",
         "dependencies": [],
         "license": null,
         "file_count": 3,
@@ -3206,44 +4711,6 @@
       }
     ],
     "工具": [
-      {
-        "name": "clipboard.js",
-        "desc": "复制到剪贴板",
-        "version": "2.0.11",
-        "file": "clipboard.js.md",
-        "tier": "conditional",
-        "status": "available",
-        "entrypoints": [],
-        "optional_entrypoints": [],
-        "global": null,
-        "dependencies": [],
-        "license": null,
-        "file_count": 2,
-        "size_kb": 9.9,
-        "files": [
-          "libs/utils/clipboard.js/clipboard.min.js",
-          "libs/utils/clipboard.js/LICENSE"
-        ]
-      },
-      {
-        "name": "dom-to-image",
-        "desc": "DOM 转图片",
-        "version": "2.6.0",
-        "file": "dom-to-image.md",
-        "tier": "specialized",
-        "status": "legacy",
-        "entrypoints": [],
-        "optional_entrypoints": [],
-        "global": null,
-        "dependencies": [],
-        "license": null,
-        "file_count": 2,
-        "size_kb": 10.2,
-        "files": [
-          "libs/utils/dom-to-image/dom-to-image.min.js",
-          "libs/utils/dom-to-image/LICENSE"
-        ]
-      },
       {
         "name": "FileSaver.js",
         "desc": "文件保存",
@@ -3270,9 +4737,78 @@
         ]
       },
       {
+        "name": "PapaParse",
+        "desc": "CSV 解析",
+        "version": "5.7.2",
+        "file": "PapaParse.md",
+        "tier": "common",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/utils/PapaParse/papaparse.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "Papa",
+        "dependencies": [],
+        "license": "MIT",
+        "file_count": 2,
+        "size_kb": 19.7,
+        "files": [
+          "libs/utils/PapaParse/LICENSE",
+          "libs/utils/PapaParse/papaparse.min.js"
+        ]
+      },
+      {
+        "name": "clipboard.js",
+        "desc": "复制到剪贴板",
+        "version": "2.0.11",
+        "file": "clipboard.js.md",
+        "tier": "conditional",
+        "status": "available",
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/utils/clipboard.js/clipboard.min.js",
+            "load": "body-end"
+          }
+        ],
+        "optional_entrypoints": [],
+        "global": "ClipboardJS",
+        "dependencies": [],
+        "license": null,
+        "file_count": 2,
+        "size_kb": 9.9,
+        "files": [
+          "libs/utils/clipboard.js/LICENSE",
+          "libs/utils/clipboard.js/clipboard.min.js"
+        ]
+      },
+      {
+        "name": "dom-to-image",
+        "desc": "DOM 转图片",
+        "version": "2.6.0",
+        "file": "dom-to-image.md",
+        "tier": "specialized",
+        "status": "legacy",
+        "entrypoints": [],
+        "optional_entrypoints": [],
+        "global": null,
+        "dependencies": [],
+        "license": null,
+        "file_count": 2,
+        "size_kb": 10.2,
+        "files": [
+          "libs/utils/dom-to-image/LICENSE",
+          "libs/utils/dom-to-image/dom-to-image.min.js"
+        ]
+      },
+      {
         "name": "fuse.js",
         "desc": "前端模糊搜索",
-        "version": "7.1.0",
+        "version": "7.5.0",
         "file": "fuse.js.md",
         "tier": "common",
         "status": "available",
@@ -3288,11 +4824,11 @@
         "dependencies": [],
         "license": "Apache-2.0",
         "file_count": 3,
-        "size_kb": 54.2,
+        "size_kb": 56.2,
         "files": [
+          "libs/utils/fuse.js/LICENSE",
           "libs/utils/fuse.js/fuse.basic.min.js",
-          "libs/utils/fuse.js/fuse.min.js",
-          "libs/utils/fuse.js/LICENSE"
+          "libs/utils/fuse.js/fuse.min.js"
         ]
       },
       {
@@ -3316,8 +4852,8 @@
         "file_count": 2,
         "size_kb": 20.1,
         "files": [
-          "libs/utils/html-to-image/html-to-image.min.js",
-          "libs/utils/html-to-image/LICENSE"
+          "libs/utils/html-to-image/LICENSE",
+          "libs/utils/html-to-image/html-to-image.min.js"
         ]
       },
       {
@@ -3327,17 +4863,23 @@
         "file": "html2canvas.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/utils/html2canvas/html2canvas.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "html2canvas",
         "dependencies": [],
         "license": null,
         "file_count": 3,
         "size_kb": 413.7,
         "files": [
+          "libs/utils/html2canvas/LICENSE",
           "libs/utils/html2canvas/html2canvas.esm.min.js",
-          "libs/utils/html2canvas/html2canvas.min.js",
-          "libs/utils/html2canvas/LICENSE"
+          "libs/utils/html2canvas/html2canvas.min.js"
         ]
       },
       {
@@ -3361,9 +4903,9 @@
         "file_count": 5,
         "size_kb": 814.6,
         "files": [
+          "libs/utils/jspdf/LICENSE",
           "libs/utils/jspdf/jspdf.es.min.js",
           "libs/utils/jspdf/jspdf.umd.min.js",
-          "libs/utils/jspdf/LICENSE",
           "libs/utils/jspdf/polyfills.es.min.js",
           "libs/utils/jspdf/polyfills.umd.min.js"
         ]
@@ -3389,8 +4931,8 @@
         "file_count": 2,
         "size_kb": 128.5,
         "files": [
-          "libs/utils/jszip/jszip.min.js",
-          "libs/utils/jszip/LICENSE.markdown"
+          "libs/utils/jszip/LICENSE.markdown",
+          "libs/utils/jszip/jszip.min.js"
         ]
       },
       {
@@ -3400,9 +4942,15 @@
         "file": "localforage.md",
         "tier": "conditional",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/utils/localforage/localforage.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "localforage",
         "dependencies": [],
         "license": null,
         "file_count": 3,
@@ -3411,31 +4959,6 @@
           "libs/utils/localforage/LICENSE",
           "libs/utils/localforage/localforage.min.js",
           "libs/utils/localforage/localforage.nopromises.min.js"
-        ]
-      },
-      {
-        "name": "PapaParse",
-        "desc": "CSV 解析",
-        "version": "5.7.0",
-        "file": "PapaParse.md",
-        "tier": "common",
-        "status": "available",
-        "entrypoints": [
-          {
-            "kind": "js",
-            "path": "libs/utils/PapaParse/papaparse.min.js",
-            "load": "body-end"
-          }
-        ],
-        "optional_entrypoints": [],
-        "global": "Papa",
-        "dependencies": [],
-        "license": "MIT",
-        "file_count": 2,
-        "size_kb": 19.5,
-        "files": [
-          "libs/utils/PapaParse/LICENSE",
-          "libs/utils/PapaParse/papaparse.min.js"
         ]
       },
       {
@@ -3470,9 +4993,15 @@
         "file": "showdown.md",
         "tier": "specialized",
         "status": "available",
-        "entrypoints": [],
+        "entrypoints": [
+          {
+            "kind": "js",
+            "path": "libs/utils/showdown/showdown.min.js",
+            "load": "body-end"
+          }
+        ],
         "optional_entrypoints": [],
-        "global": null,
+        "global": "showdown",
         "dependencies": [],
         "license": null,
         "file_count": 2,
@@ -3485,7 +5014,7 @@
       {
         "name": "signature_pad",
         "desc": "Canvas 手写签名",
-        "version": "5.1.4",
+        "version": "5.1.12",
         "file": "signature_pad.md",
         "tier": "conditional",
         "status": "available",
@@ -3499,9 +5028,9 @@
         "optional_entrypoints": [],
         "global": "SignaturePad",
         "dependencies": [],
-        "license": null,
+        "license": "MIT",
         "file_count": 3,
-        "size_kb": 32.5,
+        "size_kb": 35.5,
         "files": [
           "libs/utils/signature_pad/LICENSE",
           "libs/utils/signature_pad/signature_pad.min.js",
@@ -3511,7 +5040,7 @@
       {
         "name": "turndown",
         "desc": "HTML 转 Markdown",
-        "version": "7.2.4",
+        "version": "7.2.5",
         "file": "turndown.md",
         "tier": "conditional",
         "status": "available",
@@ -3525,9 +5054,9 @@
         "optional_entrypoints": [],
         "global": "TurndownService",
         "dependencies": [],
-        "license": null,
+        "license": "MIT",
         "file_count": 2,
-        "size_kb": 27.0,
+        "size_kb": 11.7,
         "files": [
           "libs/utils/turndown/LICENSE",
           "libs/utils/turndown/turndown.min.js"
@@ -3554,8 +5083,8 @@
         "file_count": 7,
         "size_kb": 2198.8,
         "files": [
-          "libs/utils/xlsx/cpexcel.min.js",
           "libs/utils/xlsx/LICENSE",
+          "libs/utils/xlsx/cpexcel.min.js",
           "libs/utils/xlsx/shim.min.js",
           "libs/utils/xlsx/xlsx.core.min.js",
           "libs/utils/xlsx/xlsx.full.min.js",

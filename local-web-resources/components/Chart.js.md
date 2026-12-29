@@ -1,6 +1,6 @@
 # Chart.js
 
-- 版本：4.5.0
+- 版本：4.6.4
 - 分类：数据可视化
 - 推荐级别：conditional
 - 状态：available
@@ -16,9 +16,9 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/charts/Chart.js/chart.min.js` (180.1 KB)
-- `{BASE_URL}/libs/charts/Chart.js/chart.umd.js` (203.5 KB)
-- `{BASE_URL}/libs/charts/Chart.js/chart.umd.min.js` (203.5 KB)
+- `{BASE_URL}/libs/charts/Chart.js/chart.min.js` (220.5 KB)
+- `{BASE_URL}/libs/charts/Chart.js/chart.umd.js` (220.5 KB)
+- `{BASE_URL}/libs/charts/Chart.js/chart.umd.min.js` (220.5 KB)
 
 ## 其他文件
 

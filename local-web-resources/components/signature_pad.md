@@ -1,11 +1,12 @@
 # signature_pad
 
-- 版本：5.1.4
+- 版本：5.1.12
 - 分类：工具
 - 推荐级别：conditional
 - 状态：available
 - 说明：Canvas 手写签名
 - 浏览器全局：`SignaturePad`
+- 许可：MIT
 
 ## 推荐入口
 
@@ -15,8 +16,8 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/utils/signature_pad/signature_pad.min.js` (15.2 KB)
-- `{BASE_URL}/libs/utils/signature_pad/signature_pad.umd.min.js` (16.3 KB)
+- `{BASE_URL}/libs/utils/signature_pad/signature_pad.min.js` (16.7 KB)
+- `{BASE_URL}/libs/utils/signature_pad/signature_pad.umd.min.js` (17.8 KB)
 
 ## 其他文件
 

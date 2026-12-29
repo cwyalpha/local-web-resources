@@ -4,14 +4,11 @@
 import argparse
 import json
 from pathlib import Path
+from distribution import included
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_SERVER_DIR = SCRIPT_DIR.parent.parent / "web-resources-server"
-EXCLUDED_SERVER_FILES = {
-    Path("libs/editors/codemirror/addon/mode/multiplex_test.min.js"),
-    Path("libs/layout/gridstack.js/vitest.config.min.js"),
-    Path("libs/layout/gridstack.js/vitest.setup.min.js"),
-}
+
 
 
 def scan_tree(root: Path, base: Path) -> list[dict]:
@@ -22,7 +19,7 @@ def scan_tree(root: Path, base: Path) -> list[dict]:
         files = sorted(
             path
             for path in directory.rglob("*")
-            if path.is_file() and path.relative_to(base) not in EXCLUDED_SERVER_FILES
+            if path.is_file() and included(path.relative_to(base))
         )
         entries.append(
             {

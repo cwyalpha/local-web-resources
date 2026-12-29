@@ -51,6 +51,7 @@
 ## 其他文件
 
 - `{BASE_URL}/libs/charts/echarts/LICENSE` (11.7 KB)
+- `{BASE_URL}/libs/charts/echarts/NOTICE` (0.2 KB)
 - `{BASE_URL}/libs/charts/echarts/map/json/anhui.json` (124.3 KB)
 - `{BASE_URL}/libs/charts/echarts/map/json/aomen.json` (13.1 KB)
 - `{BASE_URL}/libs/charts/echarts/map/json/beijing.json` (98.7 KB)
@@ -61,5 +62,4 @@
 - `{BASE_URL}/libs/charts/echarts/map/json/gansu.json` (103.1 KB)
 - `{BASE_URL}/libs/charts/echarts/map/json/guangdong.json` (188.4 KB)
 - `{BASE_URL}/libs/charts/echarts/map/json/guangxi.json` (164.0 KB)
-- `{BASE_URL}/libs/charts/echarts/map/json/guizhou.json` (127.1 KB)
 - ……其余 26 个文件可通过 `components/index.json` 或服务器目录检索。

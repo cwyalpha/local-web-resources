@@ -1,6 +1,6 @@
 # cropperjs
 
-- 版本：2.0.0
+- 版本：2.3.1
 - 分类：UI 组件
 - 推荐级别：specialized
 - 状态：available
@@ -17,10 +17,10 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/ui-components/cropperjs/cropper.esm.min.js` (39.5 KB)
-- `{BASE_URL}/libs/ui-components/cropperjs/cropper.esm.raw.min.js` (3.0 KB)
-- `{BASE_URL}/libs/ui-components/cropperjs/cropper.min.js` (39.7 KB)
-- `{BASE_URL}/libs/ui-components/cropperjs/cropper.raw.min.js` (3.2 KB)
+- `{BASE_URL}/libs/ui-components/cropperjs/cropper.esm.min.js` (49.5 KB)
+- `{BASE_URL}/libs/ui-components/cropperjs/cropper.esm.raw.min.js` (3.2 KB)
+- `{BASE_URL}/libs/ui-components/cropperjs/cropper.min.js` (49.7 KB)
+- `{BASE_URL}/libs/ui-components/cropperjs/cropper.raw.min.js` (3.7 KB)
 
 ## 其他文件
 

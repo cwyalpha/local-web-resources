@@ -1,6 +1,6 @@
 # highlight.js
 
-- 版本：11.11.1
+- 版本：11.13.0
 - 分类：代码高亮
 - 推荐级别：common
 - 状态：available
@@ -48,8 +48,8 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/code-highlight/highlight.js/es/highlight.min.js` (124.4 KB)
-- `{BASE_URL}/libs/code-highlight/highlight.js/highlight.min.js` (124.5 KB)
+- `{BASE_URL}/libs/code-highlight/highlight.js/es/highlight.min.js` (134.3 KB)
+- `{BASE_URL}/libs/code-highlight/highlight.js/highlight.min.js` (134.4 KB)
 
 ## 其他文件
 

@@ -1,6 +1,6 @@
 # lucide
 
-- 版本：1.55.0
+- 版本：1.96.0
 - 分类：图标
 - 推荐级别：default
 - 状态：available
@@ -17,8 +17,8 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/icons/lucide/lucide.js` (655.2 KB)
-- `{BASE_URL}/libs/icons/lucide/lucide.min.js` (439.4 KB)
+- `{BASE_URL}/libs/icons/lucide/lucide.js` (777.0 KB)
+- `{BASE_URL}/libs/icons/lucide/lucide.min.js` (518.9 KB)
 
 ## 其他文件
 

@@ -25,6 +25,11 @@
 
 /* 中文字体声明必须先导入；CSS 要求 @import 位于其他样式规则之前。 */
 @import url('./fonts-chinese.css');
+@import url('./zcool-qingke-huangyou/400.css');
+@import url('./zcool-xiaowei/400.css');
+@import url('./space-grotesk/index.css');
+@import url('./manrope/index.css');
+@import url('./geist/index.css');
 
 /* ============================================================
  * Inter - 英文 UI 无衬线字体

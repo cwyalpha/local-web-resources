@@ -1,6 +1,6 @@
 # antv-x6
 
-- 版本：3.1.7
+- 版本：3.1.8
 - 分类：数据可视化
 - 推荐级别：specialized
 - 状态：available
@@ -16,11 +16,11 @@
 
 ## CSS 文件
 
-- `{BASE_URL}/libs/charts/antv-x6/index.min.css` (2.2 KB)
+- `{BASE_URL}/libs/charts/antv-x6/index.min.css` (2.3 KB)
 
 ## JS 文件
 
-- `{BASE_URL}/libs/charts/antv-x6/x6.min.js` (569.4 KB)
+- `{BASE_URL}/libs/charts/antv-x6/x6.min.js` (569.8 KB)
 
 ## 其他文件
 

@@ -1,6 +1,6 @@
 # cytoscape
 
-- 版本：3.34.3
+- 版本：3.35.1
 - 分类：数据可视化
 - 推荐级别：specialized
 - 状态：available
@@ -17,8 +17,8 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/charts/cytoscape/cytoscape.min.js` (425.3 KB)
-- `{BASE_URL}/libs/charts/cytoscape/cytoscape.umd.min.js` (1149.5 KB)
+- `{BASE_URL}/libs/charts/cytoscape/cytoscape.min.js` (433.2 KB)
+- `{BASE_URL}/libs/charts/cytoscape/cytoscape.umd.min.js` (441.5 KB)
 - `{BASE_URL}/libs/charts/cytoscape/license-update.mjs` (1.4 KB)
 
 ## 其他文件

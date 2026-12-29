@@ -3059,7 +3059,8 @@
             root.addEventListener( 'impress:substep:hide', onSubstepHide );
 
             //When the window closes, clean up after ourselves.
-            window.onunload = function() {
+            window.onpagehide = function(event) {
+                if ( event.persisted ) return;
                 if ( consoleWindow && !consoleWindow.closed ) {
                     consoleWindow.close();
                 }

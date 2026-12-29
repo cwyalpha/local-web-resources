@@ -46,7 +46,7 @@ location /resources/ {
 
 ## 渲染网页产物
 
-运行环境需要 Node.js、`playwright`、Chromium、`echarts` 和 Pandoc。详细参数见 `render-web-artifacts/SKILL.md`。
+运行环境需要 Node.js 20+、`playwright`、Chromium、`echarts` 和 Pandoc。详细参数见 `render-web-artifacts/SKILL.md`。在维护机运行 `npm ci --prefix render-web-artifacts --ignore-scripts --no-audit --no-fund`，用 BROWSER_PATH 指定 Chrome。离线安装见 [环境复现](render-web-artifacts/references/options.md)，其他能力见 [扩展索引](render-web-artifacts/references/extensions.md)。
 
 ```bash
 node render-web-artifacts/scripts/render.mjs html \
@@ -60,11 +60,11 @@ node render-web-artifacts/scripts/render.mjs markdown \
 
 本仓库自行编写的 Skill、脚本、模板和文档采用 MIT License。`web-resources-server/libs/`、`web-resources-server/fonts/` 以及随 Skill 分发的第三方 bundle 不受本仓库 MIT License 重新授权，仍遵循各自上游许可证。详见 `THIRD_PARTY_NOTICES.md` 和资源目录中随附的许可证文件。
 
-Handsontable、Intro.js、fullPage.js 和 TinyMCE 已保留用于兼容既有环境，但属于 `license-gated` 资源；使用或再分发前必须自行确认适用的开源或商业许可。
+ApexCharts、Handsontable、Intro.js、fullPage.js 和 TinyMCE 已保留用于兼容既有环境，但属于 `license-gated` 资源；使用或再分发前必须自行确认适用的开源或商业许可。
 
 ## 配套资源更新
 
-当前配套资源为 90 个库、11 个字体家族，包含 Reveal.js / impress.js HTML 演示、数据分析、中文字体与图标。常用选型仅作参考，Agent 可根据任务自主组合已验证资源。
+v6 配套资源为 101 个库、16 个字体家族，包含 Reveal.js / impress.js HTML 演示、数据分析、中文字体与图标。常用选型仅作参考，Agent 可根据任务自主组合已验证资源。
 
 模板位于 `web-resources-server/templates/`，使用前将 `{BASE_URL}` 替换为实际资源地址。版本来源及文件哈希由 `web-resources-server/resources.lock.json` 记录。
 

@@ -1,6 +1,6 @@
 # fuse.js
 
-- 版本：7.1.0
+- 版本：7.5.0
 - 分类：工具
 - 推荐级别：common
 - 状态：available
@@ -16,8 +16,8 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/utils/fuse.js/fuse.basic.min.js` (17.3 KB)
-- `{BASE_URL}/libs/utils/fuse.js/fuse.min.js` (25.8 KB)
+- `{BASE_URL}/libs/utils/fuse.js/fuse.basic.min.js` (19.2 KB)
+- `{BASE_URL}/libs/utils/fuse.js/fuse.min.js` (25.9 KB)
 
 ## 其他文件
 

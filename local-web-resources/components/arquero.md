@@ -20,5 +20,5 @@
 
 ## 其他文件
 
-- `{BASE_URL}/libs/charts/arquero/arquero.min.js.map` (1117.5 KB)
 - `{BASE_URL}/libs/charts/arquero/LICENSE` (1.5 KB)
+- `{BASE_URL}/libs/charts/arquero/arquero.min.js.map` (1117.5 KB)

@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from distribution import included
 
 def main():
     base=Path(__file__).resolve().parents[2]
@@ -17,12 +18,12 @@ def main():
     libraries=[{'name':x['name'],'version':x['version']} for group in index['categories'].values() for x in group]
     files={}
     for p in sorted(server.rglob('*')):
-        if not p.is_file() or p.name=='resources.lock.json':continue
+        if not p.is_file() or not included(p.relative_to(server)) or p.name=='resources.lock.json':continue
         relative=p.relative_to(server).as_posix()
         if relative not in sources:raise SystemExit('Missing reviewed provenance: '+relative)
         data=p.read_bytes()
         files[relative]={**sources[relative],'size':len(data),'sha256':hashlib.sha256(data).hexdigest()}
-    lock={'schema_version':1,'release':'local-web-resources-v5','libraries':libraries,'files':files}
+    lock={'schema_version':1,'release':'local-web-resources-v6','libraries':libraries,'files':files}
     (server/'resources.lock.json').write_text(json.dumps(lock,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(f'Locked {len(files)} files, {len(libraries)} libraries. Run validate_bundle.py separately.')
 

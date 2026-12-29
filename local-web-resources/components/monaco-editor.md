@@ -3,8 +3,9 @@
 - 版本：0.53.0
 - 分类：编辑器
 - 推荐级别：specialized
-- 状态：available
+- 状态：unverified
 - 说明：VS Code 编辑器
+- 注意：当前离线副本只有重命名的 AMD 分片，不能确保 Worker 和语言分包路径有效。编辑代码优先选 CodeMirror。
 
 ## 推荐入口
 

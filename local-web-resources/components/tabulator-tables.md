@@ -1,6 +1,6 @@
 # tabulator-tables
 
-- 版本：6.6.1
+- 版本：6.7.1
 - 分类：表格
 - 推荐级别：default
 - 状态：available
@@ -34,9 +34,9 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/tables/tabulator-tables/js/jquery_wrapper.min.js` (1.7 KB)
-- `{BASE_URL}/libs/tables/tabulator-tables/js/tabulator.min.js` (443.4 KB)
-- `{BASE_URL}/libs/tables/tabulator-tables/js/tabulator_esm.min.js` (444.7 KB)
+- `{BASE_URL}/libs/tables/tabulator-tables/js/jquery_wrapper.min.js` (0.9 KB)
+- `{BASE_URL}/libs/tables/tabulator-tables/js/tabulator.min.js` (444.8 KB)
+- `{BASE_URL}/libs/tables/tabulator-tables/js/tabulator_esm.min.js` (446.1 KB)
 
 ## 其他文件
 

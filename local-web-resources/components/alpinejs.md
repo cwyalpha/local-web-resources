@@ -1,6 +1,6 @@
 # alpinejs
 
-- 版本：3.17.4
+- 版本：3.17.6
 - 分类：JS 核心
 - 推荐级别：default
 - 状态：available
@@ -17,8 +17,8 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/js-core/alpinejs/cdn.js` (133.7 KB)
-- `{BASE_URL}/libs/js-core/alpinejs/cdn.min.js` (54.6 KB)
+- `{BASE_URL}/libs/js-core/alpinejs/cdn.js` (133.8 KB)
+- `{BASE_URL}/libs/js-core/alpinejs/cdn.min.js` (54.7 KB)
 
 ## 其他文件
 

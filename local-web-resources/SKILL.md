@@ -127,6 +127,10 @@ Mermaid、SVG 和普通 DOM 也使用上述 CSS `font-family`；截图前等待 
 
 ## 进一步查阅
 
+- 网页布局、交互、字体搭配和图标选型见 [前端资源](references/frontend.md)。
+- 图像与图层编辑、地图和三维内容见 [图形资源](references/graphics.md)。
+- 需要可视化调整时，按 [静态页面模式](references/static-pages.md) 生成编辑区，默认另存为新 HTML。
+
 - HTML 幻灯片、插件与图表生命周期：`references/presentations.md`
 - 图表统计和中文词云：`references/chart-analysis.md`
 - 配套更新和校验：`references/maintenance.md`

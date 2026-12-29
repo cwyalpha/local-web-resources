@@ -1,6 +1,6 @@
 # bootstrap-icons
 
-- 版本：1.13.1
+- 版本：1.13.2
 - 分类：图标
 - 推荐级别：conditional
 - 状态：available

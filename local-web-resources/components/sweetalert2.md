@@ -1,6 +1,6 @@
 # sweetalert2
 
-- 版本：11.23.0
+- 版本：11.26.43
 - 分类：UI 组件
 - 推荐级别：common
 - 状态：available
@@ -17,14 +17,14 @@
 
 ## CSS 文件
 
-- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.min.css` (29.9 KB)
+- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.min.css` (30.8 KB)
 
 ## JS 文件
 
-- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.all.min.js` (76.6 KB)
-- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.esm.all.min.js` (76.3 KB)
-- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.esm.min.js` (46.2 KB)
-- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.min.js` (46.5 KB)
+- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.all.min.js` (80.1 KB)
+- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.esm.all.min.js` (79.8 KB)
+- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.esm.min.js` (48.7 KB)
+- `{BASE_URL}/libs/ui-components/sweetalert2/sweetalert2.min.js` (49.0 KB)
 
 ## 其他文件
 

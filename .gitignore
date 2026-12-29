@@ -36,3 +36,4 @@
 
 # Keep validation reports local.
 /reports/
+/render-web-artifacts/node_modules/

@@ -10,15 +10,12 @@ with their HTTP paths (relative to BASE_URL).
 import argparse
 import json
 from pathlib import Path
+from distribution import included
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_SKILL_DIR = SCRIPT_DIR.parent
 DEFAULT_SERV_DIR = DEFAULT_SKILL_DIR.parent / "web-resources-server"
-EXCLUDED_SERVER_FILES = {
-    "libs/editors/codemirror/addon/mode/multiplex_test.min.js",
-    "libs/layout/gridstack.js/vitest.config.min.js",
-    "libs/layout/gridstack.js/vitest.setup.min.js",
-}
+
 
 # Metadata for libraries (name -> description, usage hints)
 LIB_META = {
@@ -121,6 +118,12 @@ LIB_META = {
 }
 
 FONT_META = {
+    "geist": {"css_family": "Geist Variable", "desc": "拉丁可变字体，网页标题和数字"},
+    "manrope": {"css_family": "Manrope Variable", "desc": "拉丁可变字体，网页标题和数字"},
+    "space-grotesk": {"css_family": "Space Grotesk Variable", "desc": "拉丁可变字体，网页标题和数字"},
+    "zcool-xiaowei": {"css_family": "ZCOOL XiaoWei", "desc": "中文标题，400 字重"},
+    "zcool-qingke-huangyou": {"css_family": "ZCOOL QingKe HuangYou", "desc": "中文标题，400 字重"},
+
     "smiley-sans": {"desc": "得意黑 v2.0.1：倾斜标题字体，font-style: oblique，400 字重", "css_family": "Smiley Sans"},
     "resource-han-rounded": {"desc": "源泉圆体 v0.990：简体中文圆体，400/700 字重，保留完整字形", "css_family": "Resource Han Rounded CN"},
     "inter": {"desc": "英文 UI 无衬线字体", "css_family": "Inter"},
@@ -128,8 +131,8 @@ FONT_META = {
     "jetbrains-mono": {"desc": "代码等宽字体", "css_family": "JetBrains Mono"},
     "noto-sans-sc": {"desc": "思源黑体（替代黑体/微软雅黑）", "css_family": "Noto Sans SC"},
     "noto-serif-sc": {"desc": "思源宋体（宋体风格的正式报告和长篇正文）", "css_family": "Noto Serif SC"},
-    "lxgw-wenkai": {"desc": "霞鹜文楷（替代楷体）", "css_family": "LXGW WenKai"},
-    "lxgw-wenkai-mono": {"desc": "霞鹜文楷等宽（代码用）", "css_family": "LXGW WenKai Mono"},
+    "lxgw-wenkai": {"desc": "霞鹜文楷 1.530，400 和 500 字重", "css_family": "LXGW WenKai"},
+    "lxgw-wenkai-mono": {"desc": "霞鹜文楷等宽 1.530，400 和 500 字重", "css_family": "LXGW WenKai Mono"},
     "zhuque-fangsong": {"desc": "朱雀仿宋 v0.212 预览版（公文、正式报告仿宋正文）", "css_family": "Zhuque Fangsong"},
     "merriweather": {"desc": "英文正文衬线字体", "css_family": "Merriweather"},
 }
@@ -492,7 +495,7 @@ def scan_lib(lib_dir: Path, base_prefix: str) -> list:
             continue
         rel = f.relative_to(lib_dir)
         http_path = f"{base_prefix}/{rel.as_posix()}"
-        if http_path in EXCLUDED_SERVER_FILES:
+        if not included(Path(http_path)):
             continue
         size_kb = f.stat().st_size / 1024
         files.append({"path": http_path, "name": f.name, "size_kb": round(size_kb, 1)})
@@ -587,7 +590,7 @@ def generate_catalog_md(categories: dict) -> str:
         "",
         "推荐级别用于导航，不是白名单。根据目标、内容和视觉风格自主选择并组合资源，无需等待用户点名专业库；仅加载实际使用的资源，避免无意义的功能重复。",
         "",
-        "状态说明：`available` 可用；`legacy` 仅兼容旧页面；`duplicate` 不用于新页面；`license-gated` 使用前核对许可。",
+        "状态说明：`available` 可用；`legacy` 仅兼容旧页面；`duplicate` 不用于新页面；`license-gated` 使用前核对许可；`unverified` 未验证运行时依赖。",
         "",
         "## 分类",
         "",
@@ -619,6 +622,11 @@ def parse_args():
     parser.add_argument("--server-dir", type=Path, default=DEFAULT_SERV_DIR)
     parser.add_argument("--skill-dir", type=Path, default=DEFAULT_SKILL_DIR)
     return parser.parse_args()
+
+
+def write_component(path, text):
+    # Match the original catalogs on every build host.
+    path.write_bytes(text.replace("\n", "\r\n").encode("utf-8"))
 
 
 def main():
@@ -661,7 +669,7 @@ def main():
             md_content = generate_component_md(lib_name, cat_name, files, meta)
 
             md_path = components_dir / f"{lib_name}.md"
-            md_path.write_text(md_content, encoding="utf-8")
+            write_component(md_path, md_content)
             component_count += 1
 
             cat = meta.get("category", cat_name)
@@ -705,7 +713,7 @@ def main():
     font_lines.append("code { font-family: 'JetBrains Mono', 'LXGW WenKai Mono', monospace; }     /* 代码 */")
     font_lines.append("```")
 
-    (components_dir / "fonts.md").write_text("\n".join(font_lines) + "\n", encoding="utf-8")
+    write_component(components_dir / "fonts.md", "\n".join(font_lines) + "\n")
     component_count += 1
 
     index = {
@@ -713,15 +721,13 @@ def main():
         "server_root": "{BASE_URL}",
         "categories": categories,
     }
-    (components_dir / "index.json").write_text(
-        json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-    (components_dir / "catalog.md").write_text(generate_catalog_md(categories), encoding="utf-8")
+    write_component(components_dir / "index.json", json.dumps(index, ensure_ascii=False, indent=2))
+    write_component(components_dir / "catalog.md", generate_catalog_md(categories))
 
     print(f"\nGenerated {component_count} component files in {components_dir}")
     for cat, libs in sorted(categories.items()):
         print(f"  {cat}: {len(libs)} 个")
-    print(f"Total: {sum(len(v) for v in categories.values())} libraries + 1 fonts")
+    print(f"Total: {sum(len(v) for v in categories.values())} libraries + {len(FONT_META)} font families")
 
 
 if __name__ == "__main__":

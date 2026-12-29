@@ -1,0 +1,9 @@
+{
+  "name": "render-web-artifacts",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "echarts": "6.1.0",
+    "playwright": "1.66.1"
+  }
+}

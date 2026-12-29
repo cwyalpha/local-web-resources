@@ -1,13 +1,13 @@
 # driver.js
 
-- 版本：1.9.0
+- 版本：1.14.0
 - 分类：UI 组件
 - 推荐级别：specialized
 - 状态：available
 - 说明：新手引导/高亮
 - 浏览器全局：`driver.js`
 - 许可：MIT
-- 注意：v1.9 的 IIFE 全局为 window.driver.js；调用 window.driver.js.driver({...})，不是 window["driver.js"]。
+- 注意：v1.14 的 IIFE 全局为 window.driver.js；调用 window.driver.js.driver({...})，不是 window["driver.js"]。
 
 ## 推荐入口
 
@@ -18,12 +18,12 @@
 
 ## CSS 文件
 
-- `{BASE_URL}/libs/ui-components/driver.js/driver.css` (3.0 KB)
-- `{BASE_URL}/libs/ui-components/driver.js/driver.min.css` (3.0 KB)
+- `{BASE_URL}/libs/ui-components/driver.js/driver.css` (7.4 KB)
+- `{BASE_URL}/libs/ui-components/driver.js/driver.min.css` (7.4 KB)
 
 ## JS 文件
 
-- `{BASE_URL}/libs/ui-components/driver.js/driver.js.iife.js` (25.6 KB)
+- `{BASE_URL}/libs/ui-components/driver.js/driver.js.iife.js` (46.0 KB)
 
 ## 其他文件
 

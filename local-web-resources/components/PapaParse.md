@@ -1,6 +1,6 @@
 # PapaParse
 
-- 版本：5.7.0
+- 版本：5.7.2
 - 分类：工具
 - 推荐级别：common
 - 状态：available
@@ -16,7 +16,7 @@
 
 ## JS 文件
 
-- `{BASE_URL}/libs/utils/PapaParse/papaparse.min.js` (18.4 KB)
+- `{BASE_URL}/libs/utils/PapaParse/papaparse.min.js` (18.6 KB)
 
 ## 其他文件
 

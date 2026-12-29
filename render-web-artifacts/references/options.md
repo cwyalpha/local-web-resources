@@ -99,3 +99,9 @@ ECharts fenced block必须是严格 JSON：
 成功时 stdout 输出单行 JSON，包含输入、输出、格式、尺寸、耗时和资源警告数量。警告写入 stderr。
 
 以下情况返回非零状态：参数或 JSON 无效、导航失败、页面未捕获脚本异常、ready 超时、选择器不唯一或不可见、输出失败，以及 `--strict` 下的资源或 console error。
+
+## 环境复现
+
+Node.js 20 以上，在本 Skill 根目录用 `npm ci --ignore-scripts --no-audit --no-fund` 安装锁定的 Playwright 与 ECharts。受限网络环境可在同平台的联网维护机准备 npm 缓存，再执行 `npm ci --offline --ignore-scripts --no-audit --no-fund`。npm 依赖目录仅放在 Agent 端，不上传静态服务器。
+
+预装 Chrome 或 Chromium，必要时用 `BROWSER_PATH` 指定可执行文件路径。未指定时优先使用 Playwright 已安装的浏览器，再检查常用系统路径。Markdown 渲染另需 Pandoc。验证命令为 `node -e "require('playwright');require.resolve('echarts/dist/echarts.min.js')"` 和 `pandoc --version`，随后实际渲染一张本地 HTML 截图。
